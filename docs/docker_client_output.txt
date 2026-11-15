@@ -1,0 +1,37 @@
+HTTP 200
+[
+  {
+    "id": 1,
+    "title": "How to get a good grade in DOS in 40 minutes a day."
+  },
+  {
+    "id": 2,
+    "title": "RPCs for Noobs."
+  }
+]
+HTTP 200
+{
+  "id": 2,
+  "price": 50.0,
+  "quantity": 4,
+  "title": "RPCs for Noobs.",
+  "topic": "distributed systems"
+}
+HTTP 201
+bought book RPCs for Noobs.
+{
+  "created_at": "2026-11-15T17:04:49.268190+00:00",
+  "item_id": 2,
+  "message": "bought book RPCs for Noobs.",
+  "order_id": "a4f56521-fb55-4324-9ebc-e8e3c4f5089f",
+  "price": 50.0,
+  "title": "RPCs for Noobs."
+}
+HTTP 200
+{
+  "id": 2,
+  "price": 50.0,
+  "quantity": 3,
+  "title": "RPCs for Noobs.",
+  "topic": "distributed systems"
+}

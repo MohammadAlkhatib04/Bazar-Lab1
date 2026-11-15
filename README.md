@@ -90,9 +90,11 @@ replaced by an in-process test adapter. The second suite launches three real
 HTTP processes and exercises network communication. Each test uses temporary
 databases; it does not change the running store.
 
-Current evidence is in `docs/VALIDATION.md`. Do not describe route-test output as
-a Docker execution. Docker deployment and GitHub upload must be verified before
-the assignment is considered fully submitted.
+Current evidence is in `docs/VALIDATION.md`. The required three-container Docker
+demonstration succeeded; real host-client output and component logs are in
+`docs/docker_client_output.txt`, `docs/docker_output.txt` and `docs/docker_status.txt`.
+The separate route-test output uses an in-process adapter. GitHub upload remains
+pending before the assignment is considered fully submitted.
 
 ## Separate machines
 

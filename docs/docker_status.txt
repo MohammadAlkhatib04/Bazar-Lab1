@@ -1,0 +1,4 @@
+NAME                   IMAGE                                                                     COMMAND                  SERVICE    CREATED         STATUS                   PORTS
+bazar-lab-catalog-1    sha256:3325bbc407a96252d1c61955c499e7b628d3650170cc8bdadce3161c8bf3a1a3   "python -m services.…"   catalog    2 minutes ago   Up 2 minutes (healthy)   127.0.0.1:5001->5001/tcp
+bazar-lab-frontend-1   sha256:d20505ed3b4568e2000e814bd9ad15b726ba097d3eb207eda3d86954f350c4d1   "python -m services.…"   frontend   2 minutes ago   Up 2 minutes (healthy)   127.0.0.1:5000->5000/tcp
+bazar-lab-order-1      sha256:1e7484a9fa12a4902f8c9476cbe0fdf97ef60fdc091880496978c39777832779   "python -m services.…"   order      2 minutes ago   Up 2 minutes (healthy)   127.0.0.1:5002->5002/tcp

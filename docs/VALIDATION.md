@@ -13,8 +13,17 @@
   persistence on application recreation, and dependency-error forwarding passed.
 - `output_local.txt` contains actual route-level demonstration output;
   `component_logs_local.txt` contains matching service logs.
-- Four incremental local Git commits existed before documentation packaging;
-  the final archive also includes the later documentation commit and a Git bundle.
+- Docker Desktop 4.99.0 installed with the per-user WSL 2 configuration.
+  Docker Engine 29.9.3 runs Linux/amd64; Compose version is 5.7.0.
+  The exact client/server environment is in `docker_environment.txt`.
+- The required three-container deployment completed successfully. Catalog,
+  order and frontend all reported healthy; see `docker_status.txt`.
+- A Python client on Windows performed real HTTP requests through the frontend:
+  search returned books 1 and 2, info returned quantity 4 and price 50,
+  purchase returned 201 and an order ID, and another info returned quantity 3.
+  See `docker_client_output.txt` and the matching `docker_output.txt` logs.
+- Genuine incremental local Git commits and a complete history bundle are
+  included in the final package.
 
 ## Blocked / not verified
 
@@ -22,21 +31,16 @@
   service startup because the managed execution environment forbids the socket
   connection used by Waitress: `PermissionError: [WinError 10013]`.
   See `test_output.txt`. These are not passing integration tests.
-- Docker Desktop's official installer was downloaded and its Authenticode
-  signature validated as Docker Inc. Automatic launch did not complete;
-  the desktop app approval request timed out. Docker is not confirmed installed.
-- WSL inspection through the managed terminal returned `WSL/E_ACCESSDENIED`.
-- The Compose configuration is supplied but no container build or runtime
-  demonstration has been verified. Run `verify_windows.cmd` after Docker works.
-- No GitHub repository was created or pushed. GitHub account access is not
-  connected to this task. Local Git history is preserved in the bundle.
+- Direct Docker access from the managed terminal is denied. The successful
+  deployment evidence was produced by `verify_windows.cmd` in a regular Windows
+  session and inspected afterward. Docker itself is installed and running.
+- No GitHub repository was created or pushed. The connected GitHub tools
+  returned an `Unknown tool` error, and the in-app browser required GitHub sign-in.
+  Local Git history is preserved in the bundle.
 
 ## Required completion checks
 
-1. Install/start Docker Desktop with Linux containers and finish any Windows
-   administrator or Docker license prompts personally.
-2. Run `verify_windows.cmd` in a regular Windows session. Check that all three
-   services are healthy and review the real client/component logs in `docs`.
-3. Run the real integration suite from a terminal with normal localhost access.
-4. Commit the new Docker evidence and push the repository with its history to
-   the intended GitHub account. Only then is the deployment/submission complete.
+1. Push the repository with its incremental history and recorded Docker evidence
+   to the intended GitHub account. This submission step is still pending.
+2. For additional regression coverage, run the host-process integration suite in
+   a normal terminal. The required Compose demonstration is already verified.

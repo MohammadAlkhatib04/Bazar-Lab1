@@ -1,0 +1,119 @@
+catalog-1   | 2026-11-15 17:02:02,289 waitress INFO Serving on http://0.0.0.0:5001
+frontend-1  | 2026-11-15 17:02:13,656 waitress INFO Serving on http://0.0.0.0:5000
+order-1     | 2026-11-15 17:02:07,967 waitress INFO Serving on http://0.0.0.0:5002
+order-1     | 2026-11-15 17:02:12,757 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:02:18,005 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:02:20,363 order INFO bought book RPCs for Noobs.
+catalog-1   | 2026-11-15 17:02:07,068 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:02:12,328 catalog INFO GET /health -> 200
+order-1     | 2026-11-15 17:02:20,363 order INFO POST /purchase/2 -> 201
+order-1     | 2026-11-15 17:02:23,235 order INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:02:17,573 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:02:19,992 catalog INFO GET /search/distributed systems -> 200
+order-1     | 2026-11-15 17:02:28,474 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:02:33,707 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:02:38,937 order INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:02:18,466 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:02:19,993 frontend INFO GET /search/distributed systems -> 200
+catalog-1   | 2026-11-15 17:02:20,161 catalog INFO GET /info/2 -> 200
+catalog-1   | 2026-11-15 17:02:20,342 catalog INFO GET /info/2 -> 200
+order-1     | 2026-11-15 17:02:44,167 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:02:49,401 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:02:54,637 order INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:02:20,162 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-11-15 17:02:20,364 frontend INFO POST /purchase/2 -> 201
+catalog-1   | 2026-11-15 17:02:20,356 catalog INFO Updated book 2: delta=-1 price=None
+catalog-1   | 2026-11-15 17:02:20,356 catalog INFO POST /update/2 -> 200
+catalog-1   | 2026-11-15 17:02:20,488 catalog INFO GET /info/2 -> 200
+catalog-1   | 2026-11-15 17:02:22,811 catalog INFO GET /health -> 200
+order-1     | 2026-11-15 17:02:59,871 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:03:05,112 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:03:10,323 order INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:02:20,489 frontend INFO GET /info/2 -> 200
+order-1     | 2026-11-15 17:03:15,555 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:03:20,782 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:03:26,011 order INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:02:28,042 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:02:33,276 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:02:38,523 catalog INFO GET /health -> 200
+order-1     | 2026-11-15 17:03:31,239 order INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:02:23,710 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:02:28,952 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:02:34,190 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:02:39,426 frontend INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:02:43,750 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:02:48,979 catalog INFO GET /health -> 200
+order-1     | 2026-11-15 17:03:36,467 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:03:41,691 order INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:02:54,210 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:02:59,446 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:03:04,688 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:03:09,909 catalog INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:02:44,657 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:02:49,886 frontend INFO GET /health -> 200
+order-1     | 2026-11-15 17:03:46,924 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:03:52,158 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:03:57,377 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:04:02,598 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:04:07,821 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:04:13,046 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:04:18,261 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:04:23,472 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:04:28,691 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:04:33,923 order INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:03:15,120 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:03:20,352 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:03:25,584 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:03:30,818 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:03:36,050 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:03:41,278 catalog INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:02:55,114 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:03:00,341 frontend INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:03:46,506 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:03:51,729 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:03:56,962 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:04:02,188 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:04:07,408 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:04:12,622 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:04:17,835 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:04:23,048 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:04:28,269 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:04:33,496 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:04:38,732 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:04:43,956 catalog INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:03:05,578 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:03:10,814 frontend INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:04:48,964 catalog INFO GET /search/distributed systems -> 200
+catalog-1   | 2026-11-15 17:04:49,116 catalog INFO GET /info/2 -> 200
+catalog-1   | 2026-11-15 17:04:49,208 catalog INFO GET /health -> 200
+catalog-1   | 2026-11-15 17:04:49,253 catalog INFO GET /info/2 -> 200
+catalog-1   | 2026-11-15 17:04:49,267 catalog INFO Updated book 2: delta=-1 price=None
+frontend-1  | 2026-11-15 17:03:16,034 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:03:21,260 frontend INFO GET /health -> 200
+order-1     | 2026-11-15 17:04:39,136 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:04:44,359 order INFO GET /health -> 200
+order-1     | 2026-11-15 17:04:49,272 order INFO bought book RPCs for Noobs.
+order-1     | 2026-11-15 17:04:49,272 order INFO POST /purchase/2 -> 201
+catalog-1   | 2026-11-15 17:04:49,267 catalog INFO POST /update/2 -> 200
+catalog-1   | 2026-11-15 17:04:49,405 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-11-15 17:03:26,478 frontend INFO GET /health -> 200
+order-1     | 2026-11-15 17:04:49,596 order INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:03:31,702 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:03:36,925 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:03:42,157 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:03:47,383 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:03:52,618 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:03:57,846 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:04:03,067 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:04:08,288 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:04:13,510 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:04:18,724 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:04:23,939 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:04:29,169 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:04:34,401 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:04:39,641 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:04:44,861 frontend INFO GET /health -> 200
+frontend-1  | 2026-11-15 17:04:48,965 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-11-15 17:04:49,117 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-11-15 17:04:49,273 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-11-15 17:04:49,406 frontend INFO GET /info/2 -> 200

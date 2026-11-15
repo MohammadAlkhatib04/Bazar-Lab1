@@ -158,16 +158,19 @@ p("Five route-level Flask/SQLite tests passed on Windows with Python 3.14.10, "
   "available: exactly five succeeded, 25 returned a stock conflict, and the final "
   "stock was zero. Restocking, input rejection, searches and data persistence on "
   "application recreation also passed.")
-p("Real HTTP integration was attempted, but service startup was blocked by a "
-  "WinError 10013 socket-permission error in the managed execution environment. "
-  "The official Docker installer was downloaded; installation and three-container "
-  "execution are not verified. GitHub upload is also pending. Therefore this package "
-  "is an implementation with partial validation, not a completed deployment or "
-  "submission. docs/VALIDATION.md and the original logs state the exact status.")
-p("Run python -m unittest tests.test_services -v and python -m unittest "
-  "tests.test_integration -v after installing the requirements. On Windows, "
-  "verify_windows.cmd captures real Docker status and client/service output after "
-  "Docker works. Commit that evidence before pushing the repository to GitHub.")
+p("The required deployment was then verified with Docker Desktop 4.99.0, Engine "
+  "29.9.3 and Compose 5.7.0. All three Linux containers reported healthy. The host "
+  "client searched distributed systems, requested book 2, purchased it with status "
+  "201, and requested it again. The captured run shows quantity decreasing from "
+  "four to three at a price of 50. The order log printed bought book RPCs for Noobs. "
+  "Actual client output, service logs and container status are included in docs.")
+p("The separate host-process integration suite could not start in the managed "
+  "terminal because its sockets were denied (WinError 10013). This failed attempt "
+  "is retained separately and is not presented as a passing test. It does not "
+  "replace the successful three-container HTTP demonstration. Local Git commits "
+  "and a history bundle are supplied; GitHub upload remains pending. Run both "
+  "test suites using the README instructions, and use verify_windows.cmd to "
+  "repeat the Docker demonstration.")
 h("References")
 p("Assignment: Lab1-v3.pdf. Framework and server references: "
   "https://flask.palletsprojects.com/en/stable/deploying/waitress/ and "

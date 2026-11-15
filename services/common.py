@@ -3,6 +3,7 @@ import json
 import logging
 import os
 import sqlite3
+from contextlib import contextmanager
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
@@ -39,11 +40,16 @@ def make_app(name):
     return app
 
 
+@contextmanager
 def connect(path):
     db = sqlite3.connect(path, timeout=10)
     db.row_factory = sqlite3.Row
     db.execute("PRAGMA busy_timeout=10000")
-    return db
+    try:
+        with db:
+            yield db
+    finally:
+        db.close()
 
 
 def database_path(service):

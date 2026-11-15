@@ -34,9 +34,12 @@
 - Direct Docker access from the managed terminal is denied. The successful
   deployment evidence was produced by `verify_windows.cmd` in a regular Windows
   session and inspected afterward. Docker itself is installed and running.
-- No GitHub repository was created or pushed. The connected GitHub tools
-  returned an `Unknown tool` error, and the in-app browser required GitHub sign-in.
-  Local Git history is preserved in the bundle.
+- The private repository `MohammadAlkhatib04/Bazar-Lab1` was created through
+  the user's existing Chrome session. The local `origin` is configured.
+- Content upload is not yet confirmed. A managed-terminal push failed because
+  it could not resolve `github.com`. Run `push_github.cmd` in a normal Windows
+  session; its successful output will be saved in `docs/github_push.txt`.
+  Local Git history is also preserved in the delivery bundle.
 
 ## Required completion checks
 

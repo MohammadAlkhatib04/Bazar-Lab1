@@ -124,6 +124,10 @@ git clone bazar-history.bundle bazar-repository
 cd bazar-repository
 ```
 
-Create an empty GitHub repository in your account, then add its actual URL as
-`origin` and push `main`. Do not upload only the ZIP if commit history is graded.
-No remote repository has been created or pushed by this run.
+The private repository is prepared at
+https://github.com/MohammadAlkhatib04/Bazar-Lab1 and the local `origin` points to it.
+Run `push_github.cmd` on this Windows computer to push the existing commit history.
+Complete the normal GitHub browser sign-in if requested. The script records a
+successful push in `docs/github_push.txt`. Repository creation is confirmed;
+the content upload is not yet confirmed. Do not upload only the ZIP if commit
+history is graded.

@@ -1,8 +1,12 @@
 @echo off
 cd /d "%~dp0"
+rem A new installation may not yet be on Explorer's inherited PATH.
+set "PATH=%LOCALAPPDATA%\Programs\DockerDesktop\resources\bin;%ProgramFiles%\Docker\Docker\resources\bin;%PATH%"
 echo Checking Docker Desktop...
-docker version
+docker version > docs\docker_environment.txt 2>&1
 if errorlevel 1 goto docker_missing
+type docs\docker_environment.txt
+echo Building the three Linux services. The first download can take several minutes...
 docker compose up --build -d --wait
 if errorlevel 1 goto failed
 docker compose ps > docs\docker_status.txt

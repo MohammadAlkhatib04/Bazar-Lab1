@@ -1,0 +1,200 @@
+test_backend_unavailable (tests.test_integration.StoreTests.test_backend_unavailable) ... FAIL
+test_concurrent_buyers_cannot_oversell (tests.test_integration.StoreTests.test_concurrent_buyers_cannot_oversell) ... FAIL
+test_persistence_after_service_restart (tests.test_integration.StoreTests.test_persistence_after_service_restart) ... FAIL
+test_queries_purchase_and_order_log (tests.test_integration.StoreTests.test_queries_purchase_and_order_log) ... FAIL
+test_updates_validation_and_restock (tests.test_integration.StoreTests.test_updates_validation_and_restock) ... FAIL
+
+======================================================================
+FAIL: test_backend_unavailable (tests.test_integration.StoreTests.test_backend_unavailable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 45, in setUp
+    self.start(service)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 71, in start
+    self.fail(Path(stream.name).read_text())
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\services\catalog.py", line 88, in <module>
+    serve(create_app(), 5001)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\services\common.py", line 80, in serve
+    waitress_serve(app, host=os.getenv("HOST", "127.0.0.1"),
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   port=int(os.getenv("PORT", str(port))), threads=16)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\__init__.py", line 13, in serve
+    server = _server(app, **kw)
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\server.py", line 78, in create_server
+    last_serv = TcpWSGIServer(
+        application,
+    ...<5 lines>...
+        sockinfo=sockinfo,
+    )
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\server.py", line 228, in __init__
+    self.trigger = trigger.trigger(map)
+                   ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\trigger.py", line 171, in __init__
+    w.connect(connect_address)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions
+
+
+======================================================================
+FAIL: test_concurrent_buyers_cannot_oversell (tests.test_integration.StoreTests.test_concurrent_buyers_cannot_oversell)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 45, in setUp
+    self.start(service)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 71, in start
+    self.fail(Path(stream.name).read_text())
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\services\catalog.py", line 88, in <module>
+    serve(create_app(), 5001)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\services\common.py", line 80, in serve
+    waitress_serve(app, host=os.getenv("HOST", "127.0.0.1"),
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   port=int(os.getenv("PORT", str(port))), threads=16)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\__init__.py", line 13, in serve
+    server = _server(app, **kw)
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\server.py", line 78, in create_server
+    last_serv = TcpWSGIServer(
+        application,
+    ...<5 lines>...
+        sockinfo=sockinfo,
+    )
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\server.py", line 228, in __init__
+    self.trigger = trigger.trigger(map)
+                   ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\trigger.py", line 171, in __init__
+    w.connect(connect_address)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions
+
+
+======================================================================
+FAIL: test_persistence_after_service_restart (tests.test_integration.StoreTests.test_persistence_after_service_restart)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 45, in setUp
+    self.start(service)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 71, in start
+    self.fail(Path(stream.name).read_text())
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\services\catalog.py", line 88, in <module>
+    serve(create_app(), 5001)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\services\common.py", line 80, in serve
+    waitress_serve(app, host=os.getenv("HOST", "127.0.0.1"),
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   port=int(os.getenv("PORT", str(port))), threads=16)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\__init__.py", line 13, in serve
+    server = _server(app, **kw)
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\server.py", line 78, in create_server
+    last_serv = TcpWSGIServer(
+        application,
+    ...<5 lines>...
+        sockinfo=sockinfo,
+    )
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\server.py", line 228, in __init__
+    self.trigger = trigger.trigger(map)
+                   ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\trigger.py", line 171, in __init__
+    w.connect(connect_address)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions
+
+
+======================================================================
+FAIL: test_queries_purchase_and_order_log (tests.test_integration.StoreTests.test_queries_purchase_and_order_log)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 45, in setUp
+    self.start(service)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 71, in start
+    self.fail(Path(stream.name).read_text())
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\services\catalog.py", line 88, in <module>
+    serve(create_app(), 5001)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\services\common.py", line 80, in serve
+    waitress_serve(app, host=os.getenv("HOST", "127.0.0.1"),
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   port=int(os.getenv("PORT", str(port))), threads=16)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\__init__.py", line 13, in serve
+    server = _server(app, **kw)
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\server.py", line 78, in create_server
+    last_serv = TcpWSGIServer(
+        application,
+    ...<5 lines>...
+        sockinfo=sockinfo,
+    )
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\server.py", line 228, in __init__
+    self.trigger = trigger.trigger(map)
+                   ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\trigger.py", line 171, in __init__
+    w.connect(connect_address)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions
+
+
+======================================================================
+FAIL: test_updates_validation_and_restock (tests.test_integration.StoreTests.test_updates_validation_and_restock)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 45, in setUp
+    self.start(service)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 71, in start
+    self.fail(Path(stream.name).read_text())
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Traceback (most recent call last):
+  File "<frozen runpy>", line 203, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\services\catalog.py", line 88, in <module>
+    serve(create_app(), 5001)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\services\common.py", line 80, in serve
+    waitress_serve(app, host=os.getenv("HOST", "127.0.0.1"),
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                   port=int(os.getenv("PORT", str(port))), threads=16)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\__init__.py", line 13, in serve
+    server = _server(app, **kw)
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\server.py", line 78, in create_server
+    last_serv = TcpWSGIServer(
+        application,
+    ...<5 lines>...
+        sockinfo=sockinfo,
+    )
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\server.py", line 228, in __init__
+    self.trigger = trigger.trigger(map)
+                   ~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\.venv\Lib\site-packages\waitress\trigger.py", line 171, in __init__
+    w.connect(connect_address)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions
+
+
+----------------------------------------------------------------------
+Ran 5 tests in 2.966s
+
+FAILED (failures=5)

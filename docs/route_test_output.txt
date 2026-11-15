@@ -1,0 +1,183 @@
+test_concurrent_purchases_and_restock (tests.test_services.ServiceTests.test_concurrent_purchases_and_restock) ... 2026-11-15 18:30:47,879 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,880 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,881 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,882 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,881 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,883 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,883 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,883 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,883 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,885 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,887 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,887 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,889 catalog INFO Updated book 2: delta=-1 price=None
+2026-11-15 18:30:47,889 catalog INFO POST /update/2 -> 200
+2026-11-15 18:30:47,891 catalog INFO Updated book 2: delta=-1 price=None
+2026-11-15 18:30:47,891 catalog INFO POST /update/2 -> 200
+2026-11-15 18:30:47,893 catalog INFO Updated book 2: delta=-1 price=None
+2026-11-15 18:30:47,893 catalog INFO POST /update/2 -> 200
+2026-11-15 18:30:47,896 catalog INFO Updated book 2: delta=-1 price=None
+2026-11-15 18:30:47,896 catalog INFO POST /update/2 -> 200
+2026-11-15 18:30:47,898 order INFO bought book RPCs for Noobs.
+2026-11-15 18:30:47,898 order INFO POST /purchase/2 -> 201
+2026-11-15 18:30:47,898 frontend INFO POST /purchase/2 -> 201
+2026-11-15 18:30:47,899 catalog INFO Updated book 2: delta=-1 price=None
+2026-11-15 18:30:47,899 catalog INFO POST /update/2 -> 200
+2026-11-15 18:30:47,901 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,901 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,901 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,903 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,903 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,903 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,903 order INFO bought book RPCs for Noobs.
+2026-11-15 18:30:47,904 order INFO POST /purchase/2 -> 201
+2026-11-15 18:30:47,904 frontend INFO POST /purchase/2 -> 201
+2026-11-15 18:30:47,906 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,906 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,906 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,907 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,907 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,907 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,909 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,909 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,909 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,910 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,910 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,910 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,912 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,912 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,912 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,913 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,913 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,913 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,914 catalog INFO POST /update/2 -> 409
+2026-11-15 18:30:47,915 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,915 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,915 order INFO bought book RPCs for Noobs.
+2026-11-15 18:30:47,916 order INFO POST /purchase/2 -> 201
+2026-11-15 18:30:47,917 frontend INFO POST /purchase/2 -> 201
+2026-11-15 18:30:47,916 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,918 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,918 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,918 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,919 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,919 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,920 order INFO bought book RPCs for Noobs.
+2026-11-15 18:30:47,920 order INFO POST /purchase/2 -> 201
+2026-11-15 18:30:47,920 frontend INFO POST /purchase/2 -> 201
+2026-11-15 18:30:47,921 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,921 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,922 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,921 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,921 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,923 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,923 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,924 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,924 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,923 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,923 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,925 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,924 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,926 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,926 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,926 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,925 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,927 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,927 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,927 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,927 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,928 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:47,928 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,928 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,932 catalog INFO POST /update/2 -> 409
+2026-11-15 18:30:47,932 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,932 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,934 order INFO bought book RPCs for Noobs.
+2026-11-15 18:30:47,934 order INFO POST /purchase/2 -> 201
+2026-11-15 18:30:47,934 frontend INFO POST /purchase/2 -> 201
+2026-11-15 18:30:47,948 catalog INFO POST /update/2 -> 409
+2026-11-15 18:30:47,948 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,948 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,965 catalog INFO POST /update/2 -> 409
+2026-11-15 18:30:47,966 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,966 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,995 catalog INFO POST /update/2 -> 409
+2026-11-15 18:30:47,996 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:47,996 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:48,031 catalog INFO POST /update/2 -> 409
+2026-11-15 18:30:48,031 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:48,031 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:48,068 catalog INFO POST /update/2 -> 409
+2026-11-15 18:30:48,068 order INFO POST /purchase/2 -> 409
+2026-11-15 18:30:48,069 frontend INFO POST /purchase/2 -> 409
+2026-11-15 18:30:48,073 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:48,073 frontend INFO GET /info/2 -> 200
+2026-11-15 18:30:48,076 order INFO GET /orders -> 200
+2026-11-15 18:30:48,082 catalog INFO Updated book 2: delta=2 price=4275
+2026-11-15 18:30:48,082 catalog INFO POST /update/2 -> 200
+2026-11-15 18:30:48,086 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:48,092 catalog INFO Updated book 2: delta=-1 price=None
+2026-11-15 18:30:48,092 catalog INFO POST /update/2 -> 200
+2026-11-15 18:30:48,097 order INFO bought book RPCs for Noobs.
+2026-11-15 18:30:48,097 order INFO POST /purchase/2 -> 201
+2026-11-15 18:30:48,097 frontend INFO POST /purchase/2 -> 201
+2026-11-15 18:30:48,100 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:48,100 frontend INFO GET /info/2 -> 200
+ok
+test_dependency_error_forwarding (tests.test_services.ServiceTests.test_dependency_error_forwarding) ... 2026-11-15 18:30:48,130 frontend INFO GET /info/2 -> 503
+2026-11-15 18:30:48,131 order INFO POST /purchase/2 -> 503
+2026-11-15 18:30:48,131 frontend INFO POST /purchase/2 -> 503
+2026-11-15 18:30:48,134 order INFO GET /orders -> 200
+ok
+test_persistence_on_app_recreation (tests.test_services.ServiceTests.test_persistence_on_app_recreation) ... 2026-11-15 18:30:48,167 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:48,171 catalog INFO Updated book 2: delta=-1 price=None
+2026-11-15 18:30:48,171 catalog INFO POST /update/2 -> 200
+2026-11-15 18:30:48,175 order INFO bought book RPCs for Noobs.
+2026-11-15 18:30:48,176 order INFO POST /purchase/2 -> 201
+2026-11-15 18:30:48,176 frontend INFO POST /purchase/2 -> 201
+2026-11-15 18:30:48,180 catalog INFO Updated book 2: delta=0 price=4275
+2026-11-15 18:30:48,181 catalog INFO POST /update/2 -> 200
+2026-11-15 18:30:48,197 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:48,197 frontend INFO GET /info/2 -> 200
+2026-11-15 18:30:48,199 order INFO GET /orders -> 200
+ok
+test_search_info_purchase (tests.test_services.ServiceTests.test_search_info_purchase) ... 2026-11-15 18:30:48,230 catalog INFO GET /search/distributed systems -> 200
+2026-11-15 18:30:48,231 frontend INFO GET /search/distributed systems -> 200
+2026-11-15 18:30:48,233 catalog INFO GET /search/undergraduate school -> 200
+2026-11-15 18:30:48,234 frontend INFO GET /search/undergraduate school -> 200
+2026-11-15 18:30:48,236 catalog INFO GET /search/unknown -> 200
+2026-11-15 18:30:48,236 frontend INFO GET /search/unknown -> 200
+2026-11-15 18:30:48,239 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:48,239 frontend INFO GET /info/2 -> 200
+2026-11-15 18:30:48,241 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:48,247 catalog INFO Updated book 2: delta=-1 price=None
+2026-11-15 18:30:48,247 catalog INFO POST /update/2 -> 200
+2026-11-15 18:30:48,252 order INFO bought book RPCs for Noobs.
+2026-11-15 18:30:48,252 order INFO POST /purchase/2 -> 201
+2026-11-15 18:30:48,253 frontend INFO POST /purchase/2 -> 201
+2026-11-15 18:30:48,255 catalog INFO GET /info/2 -> 200
+2026-11-15 18:30:48,255 frontend INFO GET /info/2 -> 200
+2026-11-15 18:30:48,258 order INFO GET /orders -> 200
+ok
+test_validation_and_unknown_items (tests.test_services.ServiceTests.test_validation_and_unknown_items) ... 2026-11-15 18:30:48,288 catalog INFO POST /update/2 -> 400
+2026-11-15 18:30:48,288 catalog INFO POST /update/2 -> 400
+2026-11-15 18:30:48,289 catalog INFO POST /update/2 -> 400
+2026-11-15 18:30:48,289 catalog INFO POST /update/2 -> 400
+2026-11-15 18:30:48,289 catalog INFO POST /update/2 -> 400
+2026-11-15 18:30:48,289 catalog INFO POST /update/2 -> 400
+2026-11-15 18:30:48,290 catalog INFO POST /update/2 -> 400
+2026-11-15 18:30:48,290 catalog INFO POST /update/2 -> 400
+2026-11-15 18:30:48,290 catalog INFO POST /update/2 -> 400
+2026-11-15 18:30:48,293 catalog INFO GET /info/999 -> 404
+2026-11-15 18:30:48,293 frontend INFO GET /info/999 -> 404
+2026-11-15 18:30:48,296 catalog INFO GET /info/999 -> 404
+2026-11-15 18:30:48,296 order INFO POST /purchase/999 -> 404
+2026-11-15 18:30:48,296 frontend INFO POST /purchase/999 -> 404
+2026-11-15 18:30:48,296 frontend INFO GET /purchase/2 -> 405
+2026-11-15 18:30:48,297 catalog INFO POST /update/2 -> 400
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.480s
+
+OK

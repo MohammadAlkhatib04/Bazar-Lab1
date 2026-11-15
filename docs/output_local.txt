@@ -1,0 +1,77 @@
+Bazar.com route-level demonstration
+Transport: in-process Flask test clients; NOT a Docker/TCP execution.
+
+CLIENT GET /search/distributed%20systems
+STATUS 200
+[
+  {
+    "id": 1,
+    "title": "How to get a good grade in DOS in 40 minutes a day."
+  },
+  {
+    "id": 2,
+    "title": "RPCs for Noobs."
+  }
+]
+
+CLIENT GET /search/undergraduate%20school
+STATUS 200
+[
+  {
+    "id": 3,
+    "title": "Xen and the Art of Surviving Undergraduate School."
+  },
+  {
+    "id": 4,
+    "title": "Cooking for the Impatient Undergrad."
+  }
+]
+
+CLIENT GET /info/2
+STATUS 200
+{
+  "id": 2,
+  "price": 50.0,
+  "quantity": 5,
+  "title": "RPCs for Noobs.",
+  "topic": "distributed systems"
+}
+
+CLIENT POST /purchase/2
+STATUS 201
+bought book RPCs for Noobs.
+{
+  "created_at": "2026-11-15T16:31:42.462502+00:00",
+  "item_id": 2,
+  "message": "bought book RPCs for Noobs.",
+  "order_id": "3d8a7863-6885-45ec-8b6e-bae3f7fb3b7a",
+  "price": 50.0,
+  "title": "RPCs for Noobs."
+}
+
+CLIENT GET /info/2
+STATUS 200
+{
+  "id": 2,
+  "price": 50.0,
+  "quantity": 4,
+  "title": "RPCs for Noobs.",
+  "topic": "distributed systems"
+}
+
+CLIENT GET /info/999
+STATUS 404
+{
+  "error": "Book not found"
+}
+
+PERSISTENT ORDER LOG
+[
+  {
+    "created_at": "2026-11-15T16:31:42.462502+00:00",
+    "item_id": 2,
+    "order_id": "3d8a7863-6885-45ec-8b6e-bae3f7fb3b7a",
+    "price": 50.0,
+    "title": "RPCs for Noobs."
+  }
+]

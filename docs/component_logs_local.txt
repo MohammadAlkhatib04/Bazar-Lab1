@@ -1,0 +1,17 @@
+2026-11-15 18:31:42,446 catalog INFO GET /search/distributed systems -> 200
+2026-11-15 18:31:42,446 frontend INFO GET /search/distributed systems -> 200
+2026-11-15 18:31:42,449 catalog INFO GET /search/undergraduate school -> 200
+2026-11-15 18:31:42,449 frontend INFO GET /search/undergraduate school -> 200
+2026-11-15 18:31:42,452 catalog INFO GET /info/2 -> 200
+2026-11-15 18:31:42,453 frontend INFO GET /info/2 -> 200
+2026-11-15 18:31:42,455 catalog INFO GET /info/2 -> 200
+2026-11-15 18:31:42,462 catalog INFO Updated book 2: delta=-1 price=None
+2026-11-15 18:31:42,462 catalog INFO POST /update/2 -> 200
+2026-11-15 18:31:42,467 order INFO bought book RPCs for Noobs.
+2026-11-15 18:31:42,468 order INFO POST /purchase/2 -> 201
+2026-11-15 18:31:42,468 frontend INFO POST /purchase/2 -> 201
+2026-11-15 18:31:42,470 catalog INFO GET /info/2 -> 200
+2026-11-15 18:31:42,471 frontend INFO GET /info/2 -> 200
+2026-11-15 18:31:42,473 catalog INFO GET /info/999 -> 404
+2026-11-15 18:31:42,473 frontend INFO GET /info/999 -> 404
+2026-11-15 18:31:42,476 order INFO GET /orders -> 200

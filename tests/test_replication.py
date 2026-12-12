@@ -185,6 +185,28 @@ class ReplicatedStoreTests(unittest.TestCase):
         self.assert_equal(0, 5, 0)
         self.assertIsNone(self.apps["catalog1"].extensions["coordinator"].unfinished())
 
+    def test_lost_begin_ack_can_retry_same_key_without_an_unjournaled_write(self):
+        self.fail = (("frontend", "/internal/cache/begin"), "after")
+        self.assertEqual(self.sale().status_code, 503)
+        self.assertEqual(self.writer, "sale-1")
+        self.assert_equal(0, 5, 0)
+        self.assertIsNone(self.apps["catalog1"].extensions["coordinator"].unfinished())
+        self.fail = None
+        self.assertEqual(self.sale(node="order2").status_code, 201)
+        self.assert_equal(1, 4, 1)
+
+    def test_applied_operation_releases_after_controlled_frontend_restart(self):
+        self.fail = (("frontend", "/internal/cache/end"), "before")
+        self.assertEqual(self.sale().status_code, 503)
+        self.assertEqual(self.writer, "sale-1")
+        # Model a stopped/restarted frontend after the cluster has fully committed.
+        self.writer = self.completed = None
+        self.reload("catalog1")
+        self.fail = None
+        self.assertEqual(self.call("catalog1", "/internal/cluster/recover", "POST", auth=True).status_code, 200)
+        self.assert_equal(1, 4, 1)
+        self.assertIsNone(self.writer)
+
     def test_internal_authentication_and_bad_replication_payload(self):
         for node in self.paths:
             self.assertEqual(self.call(node, "/internal/replication/state").status_code, 401)

@@ -37,8 +37,10 @@ def main():
     if not args.git:
         parser.error("Git not found; pass --git with the Git executable path")
     env = os.environ.copy()
-    env.update(GIT_TRACE="0", GIT_TRACE_CURL="0", GIT_CURL_VERBOSE="0",
-               GCM_TRACE="0", GCM_TRACE_SECRETS="0")
+    # Git treats the presence of GIT_CURL_VERBOSE as enabling verbosity, even
+    # when its text is "0". Remove trace variables instead of assigning zero.
+    for name in ("GIT_TRACE", "GIT_TRACE_CURL", "GIT_CURL_VERBOSE", "GCM_TRACE", "GCM_TRACE_SECRETS"):
+        env.pop(name, None)
     log_path = ROOT / "tmp" / "mosab-push.txt"
     log_path.parent.mkdir(exist_ok=True)
     with log_path.open("w", encoding="utf-8") as log:
@@ -100,7 +102,7 @@ def main():
                        GIT_CONFIG_KEY_1="http.https://github.com/.extraheader",
                        GIT_CONFIG_VALUE_1="Authorization: Basic " + base64.b64encode((LOGIN + ":" + token).encode()).decode(),
                        GIT_CONFIG_KEY_2="credential.helper", GIT_CONFIG_VALUE_2="",
-                       GIT_TERMINAL_PROMPT="0", GIT_TRACE="0", GIT_TRACE_CURL="0", GIT_CURL_VERBOSE="0")
+                       GIT_TERMINAL_PROMPT="0")
             git("fetch", "origin")
             branches = [branch]
             if args.include_integration and branch != "integration/lab2-validation":

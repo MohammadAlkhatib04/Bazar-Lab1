@@ -17,6 +17,7 @@ class IdentityGuardTests(unittest.TestCase):
 
         def git(command, **kwargs):
             calls.append(command)
+            self.assertNotIn("GIT_CURL_VERBOSE", kwargs["env"])
             output = ""
             if "credential" in command and "fill" in command:
                 output = "username=fixture\npassword=fixture-token-never-log\n"

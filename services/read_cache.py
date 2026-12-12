@@ -6,6 +6,7 @@ No timeout ever releases a granted writer: uncertain writes fail closed.
 from collections import OrderedDict
 from contextlib import contextmanager
 from copy import deepcopy
+from math import isfinite
 from threading import Condition
 from time import monotonic
 
@@ -16,7 +17,7 @@ class WriteBusy(Exception):
 
 class ReadCache:
     def __init__(self, enabled=False, capacity=256, ttl=30.0, clock=monotonic):
-        if capacity < 1 or ttl <= 0:
+        if capacity < 1 or not isfinite(ttl) or ttl <= 0:
             raise ValueError("Cache capacity and TTL must be positive")
         self.enabled = enabled
         self.capacity = capacity
@@ -81,6 +82,8 @@ class ReadCache:
                     # Retain ownership: a lost/late retry must resolve the same ID.
                     raise TimeoutError("Reads did not drain; retry the same operation ID")
                 self._condition.wait(remaining)
+            if self._writer != operation_id:
+                raise WriteBusy("Operation was already released by another callback")
             self._granted = True
 
     def end(self, operation_id):

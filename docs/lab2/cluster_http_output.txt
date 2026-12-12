@@ -1,0 +1,14 @@
+setUpClass (test_cluster_http.ClusterHTTPTests) ... ERROR
+
+======================================================================
+ERROR: setUpClass (test_cluster_http.ClusterHTTPTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab-integration\tests\test_cluster_http.py", line 69, in setUpClass
+    raise RuntimeError("Five-process frontend did not become ready; last error: " + str(last_error))
+RuntimeError: Five-process frontend did not become ready; last error: <urlopen error timed out>
+
+----------------------------------------------------------------------
+Ran 0 tests in 12.071s
+
+FAILED (errors=1)

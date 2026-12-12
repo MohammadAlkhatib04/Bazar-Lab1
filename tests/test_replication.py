@@ -63,13 +63,17 @@ class ReplicatedStoreTests(unittest.TestCase):
             if self.fail == (failure, "before"):
                 return {"error": "simulated unreachable peer"}, 503
             if path.startswith("/internal/replication/") and method == "POST":
-                self.assertIsNotNone(self.writer, "Participant changed before frontend begin")
+                real_cache = self.apps["frontend"].extensions.get("read_cache")
+                owns_gate = real_cache.stats()["write_blocked"] if real_cache is not None else self.writer is not None
+                self.assertTrue(owns_gate, "Participant changed before frontend begin")
                 self.events.append((node, path.rsplit("/", 1)[1], body["operation_id"]))
             with self.apps[node].test_client() as client:
                 response = client.open(path, method=method, json=body, headers=headers or {})
             if self.fail == (failure, "after"):
                 return {"error": "simulated lost ACK"}, 503
             return response.get_json(), response.status_code
+
+        self.transport = transport
 
         for target in ("services.coordinator.http_json", "services.order.http_json", "services.catalog.http_json"):
             patcher = patch(target, side_effect=transport)

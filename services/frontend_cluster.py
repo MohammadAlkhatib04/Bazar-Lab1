@@ -21,6 +21,8 @@ def create_cluster_app():
         raise RuntimeError("Merge feature/lab2-frontend-cache before running the Lab 2 deployment")
     ready = Event()
     app.extensions["cluster_ready"] = ready
+    # Capture validated startup settings before creating the worker thread.
+    app.extensions["cluster_connection"] = (origin(os.environ["CATALOG_LEADER_URL"]), internal_token())
 
     @app.before_request
     def startup_barrier():
@@ -35,8 +37,7 @@ def create_cluster_app():
 
 
 def wait_for_cluster(app, stop=None):
-    leader = origin(os.environ["CATALOG_LEADER_URL"])
-    token = internal_token()
+    leader, token = app.extensions["cluster_connection"]
     stop = stop or Event()
     logger = logging.getLogger("cluster-startup")
     while not stop.is_set():

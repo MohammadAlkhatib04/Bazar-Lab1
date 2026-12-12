@@ -48,7 +48,13 @@ def create_app():
 
     def forward_write(target, path, body=None):
         # Never cache or retry a mutation: a lost response may hide a committed sale.
-        if body is None:
+        key = request.headers.get("Idempotency-Key")
+        if key is not None:
+            if not key.strip() or len(key) > 128:
+                abort(400, "Idempotency-Key must be nonempty and up to 128 characters")
+            data, status = http_json(target.next(), path, "POST", body,
+                                     headers={"Idempotency-Key": key})
+        elif body is None:
             data, status = http_json(target.next(), path, "POST")
         else:
             data, status = http_json(target.next(), path, "POST", body)

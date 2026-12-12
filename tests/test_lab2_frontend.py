@@ -98,6 +98,17 @@ class FrontendTests(unittest.TestCase):
                 self.assertEqual(self.call("/purchase/2", "POST").status_code, status)
                 self.assertEqual(backend.call_count, 1)
 
+    def test_idempotency_key_is_forwarded_without_retry(self):
+        with patch("services.frontend.http_json", return_value=({"error": "unknown"}, 503)) as backend:
+            with self.app.test_client() as client:
+                response = client.post("/purchase/2", headers={"Idempotency-Key": "client-sale-key"})
+                self.assertEqual(response.status_code, 503)
+                self.assertEqual(backend.call_count, 1)
+                self.assertEqual(backend.call_args.kwargs["headers"], {"Idempotency-Key": "client-sale-key"})
+                response = client.post("/purchase/2", headers={"Idempotency-Key": " "})
+                self.assertEqual(response.status_code, 400)
+                self.assertEqual(backend.call_count, 1)
+
     def test_restock_body_forwarding(self):
         with patch("services.frontend.http_json", return_value=({"quantity": 10}, 200)) as backend:
             response = self.call("/update/2", "POST", {"quantity_delta": 5})

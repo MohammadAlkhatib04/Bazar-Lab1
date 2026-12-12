@@ -1,0 +1,26 @@
+test_concurrent_purchases_and_restock (test_services.ServiceTests.test_concurrent_purchases_and_restock) ... ok
+test_dependency_error_forwarding (test_services.ServiceTests.test_dependency_error_forwarding) ... ok
+test_persistence_on_app_recreation (test_services.ServiceTests.test_persistence_on_app_recreation) ... ok
+test_search_info_purchase (test_services.ServiceTests.test_search_info_purchase) ... ok
+test_validation_and_unknown_items (test_services.ServiceTests.test_validation_and_unknown_items) ... ok
+test_applied_operation_releases_after_controlled_frontend_restart (test_replication.ReplicatedStoreTests.test_applied_operation_releases_after_controlled_frontend_restart) ... ok
+test_divergent_replica_is_not_silently_overwritten (test_replication.ReplicatedStoreTests.test_divergent_replica_is_not_silently_overwritten) ... ok
+test_frontend_unavailable_prevents_all_database_writes (test_replication.ReplicatedStoreTests.test_frontend_unavailable_prevents_all_database_writes) ... ok
+test_internal_authentication_and_bad_replication_payload (test_replication.ReplicatedStoreTests.test_internal_authentication_and_bad_replication_payload) ... ok
+test_lost_begin_ack_can_retry_same_key_without_an_unjournaled_write (test_replication.ReplicatedStoreTests.test_lost_begin_ack_can_retry_same_key_without_an_unjournaled_write) ... ok
+test_lost_commit_ack_and_leader_restart_do_not_decrement_twice (test_replication.ReplicatedStoreTests.test_lost_commit_ack_and_leader_restart_do_not_decrement_twice) ... ok
+test_lost_end_ack_does_not_duplicate_completed_sale (test_replication.ReplicatedStoreTests.test_lost_end_ack_does_not_duplicate_completed_sale) ... ok
+test_lost_finalize_ack_can_be_replayed (test_replication.ReplicatedStoreTests.test_lost_finalize_ack_can_be_replayed) ... ok
+test_parallel_purchases_cannot_oversell_or_duplicate_logs (test_replication.ReplicatedStoreTests.test_parallel_purchases_cannot_oversell_or_duplicate_logs) ... ok
+test_participant_rejects_changed_replay_and_unprepared_commit (test_replication.ReplicatedStoreTests.test_participant_rejects_changed_replay_and_unprepared_commit) ... ok
+test_persistent_restart_keeps_revisions_stock_and_both_order_logs (test_replication.ReplicatedStoreTests.test_persistent_restart_keeps_revisions_stock_and_both_order_logs) ... ok
+test_prepare_peer_failure_blocks_then_durable_recovery_completes_once (test_replication.ReplicatedStoreTests.test_prepare_peer_failure_blocks_then_durable_recovery_completes_once) ... ok
+test_sale_restock_price_and_idempotency_across_order_nodes (test_replication.ReplicatedStoreTests.test_sale_restock_price_and_idempotency_across_order_nodes) ... ok
+test_seven_books_and_independent_databases (test_replication.ReplicatedStoreTests.test_seven_books_and_independent_databases) ... ok
+test_wrong_authenticated_account_stops_before_any_push (test_publisher_identity.IdentityGuardTests.test_wrong_authenticated_account_stops_before_any_push) ... ok
+test_wrong_commit_author_stops_even_with_mosab_credentials (test_publisher_identity.IdentityGuardTests.test_wrong_commit_author_stops_even_with_mosab_credentials) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 3.556s
+
+OK

@@ -3,6 +3,13 @@
 Three small Flask microservices: a stateless front end, a persistent catalog,
 and a persistent order service. They communicate through JSON REST APIs.
 
+## Lab 2 backend feature
+
+MosabDawood's replicated backend, Docker configuration and recovery protocol:
+[docs/lab2/BACKEND.md](docs/lab2/BACKEND.md).
+This branch starts from Lab 1; combine it with `feature/lab2-frontend-cache`
+before running `compose.lab2.yaml`. The commands below remain the Lab 1 profile.
+
 ## Run the required Docker deployment
 
 Install and start Docker Desktop using its Linux/WSL 2 backend. From this folder:

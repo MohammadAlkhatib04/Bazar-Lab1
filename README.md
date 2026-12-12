@@ -11,9 +11,10 @@ Team responsibilities and the backend integration contract:
 MosabDawood's replicated backend, Docker configuration and recovery protocol:
 [docs/lab2/BACKEND.md](docs/lab2/BACKEND.md).
 Both feature branches are combined here. Use `compose.lab2.yaml` for the five
-services; the commands below remain the Lab 1 profile. Runtime/performance checks
-must be completed before calling this a finished Lab 2 submission. Current
+services; the commands below remain the Lab 1 profile. All 47 checks including
+five-process HTTP passed; Docker/performance evidence is still pending. Current
 combined evidence and remaining steps: [docs/lab2/INTEGRATION.md](docs/lab2/INTEGRATION.md).
+Run `measure_lab2.cmd` for the remaining container/measurement workflow.
 
 ## Run the required Docker deployment
 

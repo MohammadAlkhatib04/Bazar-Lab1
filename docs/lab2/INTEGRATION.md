@@ -6,9 +6,12 @@ independent from main for a separate review; this branch is for combined checks.
 
 ## Observed results
 
-`python tools/check_integrated.py --output docs/lab2/integrated_test_output.txt`
+`python tools/check_integrated.py --http --output tmp/final-integrated-check.txt`
 
-**44 tests passed.** [Actual output](integrated_test_output.txt).
+**47 tests passed in 8.827 seconds** in the user's normal terminal.
+[Actual output](integrated_test_output.txt), copied from the successful run.
+This includes all three real five-process HTTP tests: cache/purchase/restock and
+replica equality, same-key retry across order nodes, and peer failure/restart.
 This includes 5 tests using the REAL frontend/cache and four REAL independent
 SQLite-backed participant apps, with only HTTP delivery adapted in-process.
 They verify purchase/restock invalidation, identical stock/order replicas,
@@ -25,24 +28,34 @@ Python compilation and whitespace checks passed. Compose YAML config validation
 passed with a generated private token. No secret is committed or sent in the
 Docker build context. Four separate named volumes hold the four backend DBs.
 
-## HTTP and Docker remain unconfirmed
+## HTTP confirmed; Docker measurements remain pending
 
 The real five-process suite was attempted in this execution environment and
 failed at startup readiness: frontend stayed initializing; the last HTTP error
-was a timeout. No test body ran. Actual output is in cluster_http_output.txt,
+was a timeout. No test body ran. Historical output is in cluster_http_sandbox_attempt.txt,
 and retained process logs are under tmp/cluster-http. This failure is not counted
 as a passing runtime test or attributed to a specific unverified root cause.
+The later normal-terminal run passed all 47 checks, superseding that HTTP blocker.
+The current HTTP summary is in cluster_http_output.txt.
 
 Docker's Linux engine pipe was unavailable. `docker desktop start` then failed
 while accessing Docker Desktop's Windows registry entries (including an access
-denied result). No five-container deployment or performance measurement is claimed.
+denied result). Docker Desktop was subsequently opened and showed Engine running,
+but this execution environment was still denied access to its named pipe. No
+five-container deployment or performance measurement is claimed yet.
 
 Run verify_lab2.cmd from this checkout in a normal user terminal. It writes to
 ignored tmp/final-integrated-check.txt and runs all 44 checks plus the three real
-five-process HTTP tests. If successful, start Docker Desktop and follow BACKEND.md
-to run the five-service profile. Then perform the cache-on/off benchmarks in
-FRONTEND.md, retaining raw results and topology/environment details. The final
-Lab 2 design/performance report still needs those integrated runtime results.
+five-process HTTP tests. For the remaining Docker evidence, run measure_lab2.cmd.
+It uses two fresh independent five-container projects on ports beginning at 5100,
+performs the same preparation writes, verifies cache/replica consistency, and
+collects cache-on/off timings without deleting volumes or changing Lab 1.
+Raw output is saved in docs/lab2/results/run-...; the design/report generator
+uses only complete observed runs. See MEASUREMENTS.md for details. The 3-page
+design.pdf is generated and visually inspected; its measurement status remains
+explicitly pending. No performance_report.pdf exists until a measured run succeeds.
+Three helper tests passed for divergence/failure refusal and honest speedup math;
+two publisher guard tests passed after removing trace variables to quiet Git output.
 
 ## Supported consistency and recovery
 

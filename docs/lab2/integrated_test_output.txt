@@ -42,8 +42,11 @@ test_inflight_old_read_and_real_write_do_not_deadlock_or_refill_stale (test_clus
 test_sale_restock_and_search_invalidation_with_real_callbacks (test_cluster_frontend.IntegratedFrontendTests.test_sale_restock_and_search_invalidation_with_real_callbacks) ... ok
 test_same_key_crosses_frontend_and_both_order_nodes_once (test_cluster_frontend.IntegratedFrontendTests.test_same_key_crosses_frontend_and_both_order_nodes_once) ... ok
 test_uncertain_commit_blocks_real_cache_until_recovery (test_cluster_frontend.IntegratedFrontendTests.test_uncertain_commit_blocks_real_cache_until_recovery) ... ok
+test_cache_purchase_restock_and_four_replica_contents (test_cluster_http.ClusterHTTPTests.test_cache_purchase_restock_and_four_replica_contents) ... ok
+test_idempotency_key_survives_frontend_and_different_order_nodes (test_cluster_http.ClusterHTTPTests.test_idempotency_key_survives_frontend_and_different_order_nodes) ... ok
+test_peer_unavailable_then_restart_does_not_lose_or_duplicate_sale (test_cluster_http.ClusterHTTPTests.test_peer_unavailable_then_restart_does_not_lose_or_duplicate_sale) ... ok
 
 ----------------------------------------------------------------------
-Ran 44 tests in 5.045s
+Ran 47 tests in 8.827s
 
 OK

@@ -1,0 +1,2 @@
+# Optional PDF/chart generation only; service runtime uses requirements.txt.
+reportlab==4.4.9

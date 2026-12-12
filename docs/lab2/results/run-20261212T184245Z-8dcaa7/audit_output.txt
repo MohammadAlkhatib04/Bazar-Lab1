@@ -1,0 +1,21 @@
+{
+  "cache-on": {
+    "samples": 300,
+    "statuses": {
+      "200": 280,
+      "201": 20
+    },
+    "containers": 5,
+    "final_revision": 23
+  },
+  "cache-off": {
+    "samples": 300,
+    "statuses": {
+      "200": 280,
+      "201": 20
+    },
+    "containers": 5,
+    "final_revision": 23
+  }
+}
+Observed data, means, cache headers, replicas and five-container health verified.

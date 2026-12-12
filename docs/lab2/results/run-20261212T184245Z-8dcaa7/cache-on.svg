@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="370" viewBox="0 0 850 370">
+<rect width="100%" height="100%" fill="white"/>
+<text x="15" y="24" font-family="sans-serif">cache-on: mean successful HTTP latency (ms)</text>
+<text x="15" y="60" font-family="sans-serif">info</text>
+<rect x="255" y="42" width="32.42" height="25" fill="#2864c8"/>
+<text x="297.42" y="60" font-family="sans-serif">7.682</text>
+<text x="15" y="105" font-family="sans-serif">search</text>
+<rect x="255" y="87" width="32.34" height="25" fill="#2864c8"/>
+<text x="297.34" y="105" font-family="sans-serif">7.662</text>
+<text x="15" y="150" font-family="sans-serif">purchase</text>
+<rect x="255" y="132" width="460.00" height="25" fill="#2864c8"/>
+<text x="725.00" y="150" font-family="sans-serif">108.988</text>
+<text x="15" y="195" font-family="sans-serif">first-info-after-purchase</text>
+<rect x="255" y="177" width="25.74" height="25" fill="#2864c8"/>
+<text x="290.74" y="195" font-family="sans-serif">6.098</text>
+<text x="15" y="240" font-family="sans-serif">begin-invalidation</text>
+<rect x="255" y="222" width="18.13" height="25" fill="#2864c8"/>
+<text x="283.13" y="240" font-family="sans-serif">4.296</text>
+<text x="15" y="285" font-family="sans-serif">end-noop-write</text>
+<rect x="255" y="267" width="26.22" height="25" fill="#2864c8"/>
+<text x="291.22" y="285" font-family="sans-serif">6.213</text>
+<text x="15" y="330" font-family="sans-serif">first-info-after-invalidation</text>
+<rect x="255" y="312" width="26.50" height="25" fill="#2864c8"/>
+<text x="291.50" y="330" font-family="sans-serif">6.280</text>
+</svg>

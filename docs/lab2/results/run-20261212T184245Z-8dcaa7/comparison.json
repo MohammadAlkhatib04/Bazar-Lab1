@@ -1,0 +1,65 @@
+[
+  {
+    "phase": "info",
+    "cache_on_ms": 7.6821759999438655,
+    "cache_off_ms": 8.870691999909468,
+    "speedup": 1.154710852755038,
+    "improvement_percent": 13.398233192830189,
+    "samples_on": 100,
+    "samples_off": 100
+  },
+  {
+    "phase": "search",
+    "cache_on_ms": 7.662471000003279,
+    "cache_off_ms": 9.945998000093823,
+    "speedup": 1.2980144394790618,
+    "improvement_percent": 22.959254567203843,
+    "samples_on": 100,
+    "samples_off": 100
+  },
+  {
+    "phase": "purchase",
+    "cache_on_ms": 108.98816999997507,
+    "cache_off_ms": 125.8922299997721,
+    "speedup": 1.155099952589358,
+    "improvement_percent": 13.427405329008494,
+    "samples_on": 20,
+    "samples_off": 20
+  },
+  {
+    "phase": "first-info-after-purchase",
+    "cache_on_ms": 6.098429999656219,
+    "cache_off_ms": 9.876155000074505,
+    "speedup": 1.619458614861734,
+    "improvement_percent": 38.25096913110201,
+    "samples_on": 20,
+    "samples_off": 20
+  },
+  {
+    "phase": "begin-invalidation",
+    "cache_on_ms": 4.296175000126823,
+    "cache_off_ms": 8.79117500016946,
+    "speedup": 2.0462795393367226,
+    "improvement_percent": 51.13082153359466,
+    "samples_on": 20,
+    "samples_off": 20
+  },
+  {
+    "phase": "end-noop-write",
+    "cache_on_ms": 6.213180000304419,
+    "cache_off_ms": 9.04478000011295,
+    "speedup": 1.4557408605045719,
+    "improvement_percent": 31.30645521254437,
+    "samples_on": 20,
+    "samples_off": 20
+  },
+  {
+    "phase": "first-info-after-invalidation",
+    "cache_on_ms": 6.279799999992974,
+    "cache_off_ms": 10.294069999781641,
+    "speedup": 1.6392353259328574,
+    "improvement_percent": 38.995946208582396,
+    "samples_on": 20,
+    "samples_off": 20
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "run_id": "run-20261212T184245Z-8dcaa7",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+  "logical_cpu_count": 20,
+  "docker_server": {
+    "server_version": "29.9.3",
+    "os": "Docker Desktop",
+    "architecture": "x86_64",
+    "cpus": 20,
+    "memory_bytes": 8126312448
+  },
+  "source_commit": "71b07dc6c6a66d7d98ebd73d16160302acaff0b6",
+  "topology": "Five Linux containers on one Windows Docker Desktop host; client on host",
+  "ports": {
+    "frontend": "http://127.0.0.1:5100",
+    "catalog1": "http://127.0.0.1:5101",
+    "catalog2": "http://127.0.0.1:5111",
+    "order1": "http://127.0.0.1:5102",
+    "order2": "http://127.0.0.1:5112"
+  },
+  "samples": 100,
+  "buys": 20,
+  "invalidations": 20
+}

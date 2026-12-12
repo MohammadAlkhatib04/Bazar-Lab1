@@ -1,0 +1,16 @@
+docker-info.json: exit 0
+compose-version.txt: exit 0
+source-commit.txt: exit 0
+build.txt: exit 0
+image-id.txt: exit 0
+cache-on-startup.txt: exit 0
+cache-on-containers.json: exit 0
+cache-on-benchmark-output.txt: exit 0
+cache-on-component-logs.txt: exit 0
+cache-on-stop.txt: exit 0
+cache-off-startup.txt: exit 0
+cache-off-containers.json: exit 0
+cache-off-benchmark-output.txt: exit 0
+cache-off-component-logs.txt: exit 0
+cache-off-stop.txt: exit 0
+cache-on-reopened.txt: exit 0

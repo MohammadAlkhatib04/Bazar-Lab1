@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "projects": {
+    "cache-on": "bazar-lab2-run-20261212t184245z-8dcaa7-on",
+    "cache-off": "bazar-lab2-run-20261212t184245z-8dcaa7-off"
+  },
+  "run_id": "run-20261212T184245Z-8dcaa7",
+  "baseline_stock": 100,
+  "premeasurement_orders": 1,
+  "note": "Two fresh independent deployments; no volume deleted"
+}

@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "url": "http://127.0.0.1:5100",
+    "label": "cache-on",
+    "samples": 100,
+    "buy_count": 20,
+    "barrier_samples": 20,
+    "topic": "distributed systems",
+    "item": 2,
+    "failure": null,
+    "timestamp_utc": "2026-12-12T18:43:14Z"
+  },
+  "results": {
+    "info": {
+      "attempts": 100,
+      "successful": 100,
+      "mean_success_ms": 7.6821759999438655,
+      "statuses": {
+        "200": 100
+      },
+      "cache": {
+        "HIT": 100
+      }
+    },
+    "search": {
+      "attempts": 100,
+      "successful": 100,
+      "mean_success_ms": 7.662471000003279,
+      "statuses": {
+        "200": 100
+      },
+      "cache": {
+        "HIT": 100
+      }
+    },
+    "purchase": {
+      "attempts": 20,
+      "successful": 20,
+      "mean_success_ms": 108.98816999997507,
+      "statuses": {
+        "201": 20
+      },
+      "cache": {
+        "": 20
+      }
+    },
+    "first-info-after-purchase": {
+      "attempts": 20,
+      "successful": 20,
+      "mean_success_ms": 6.098429999656219,
+      "statuses": {
+        "200": 20
+      },
+      "cache": {
+        "MISS": 20
+      }
+    },
+    "begin-invalidation": {
+      "attempts": 20,
+      "successful": 20,
+      "mean_success_ms": 4.296175000126823,
+      "statuses": {
+        "200": 20
+      },
+      "cache": {
+        "": 20
+      }
+    },
+    "end-noop-write": {
+      "attempts": 20,
+      "successful": 20,
+      "mean_success_ms": 6.213180000304419,
+      "statuses": {
+        "200": 20
+      },
+      "cache": {
+        "": 20
+      }
+    },
+    "first-info-after-invalidation": {
+      "attempts": 20,
+      "successful": 20,
+      "mean_success_ms": 6.279799999992974,
+      "statuses": {
+        "200": 20
+      },
+      "cache": {
+        "MISS": 20
+      }
+    }
+  }
+}

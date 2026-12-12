@@ -129,16 +129,20 @@ def performance(result):
     for row in rows:
         data.append([row["phase"], f'{row["cache_on_ms"]:.3f}', f'{row["cache_off_ms"]:.3f}', f'{row["speedup"]:.2f}x', str(row["samples_on"])])
     chart = Drawing(500, 245)
-    bars = VerticalBarChart()
-    bars.x, bars.y, bars.width, bars.height = 58, 52, 405, 150
-    selected = [row for row in rows if row["phase"] in ("info", "search", "purchase")]
-    bars.data = [[row["cache_on_ms"] for row in selected], [row["cache_off_ms"] for row in selected]]
-    bars.categoryAxis.categoryNames = [row["phase"] for row in selected]
-    bars.valueAxis.valueMin = 0
-    bars.bars[0].fillColor, bars.bars[1].fillColor = BLUE, colors.HexColor("#dc8a2e")
-    bars.groupSpacing = 12
-    chart.add(bars)
-    chart.add(String(18, 222, "Mean successful response time (ms)", fontName="Helvetica-Bold", fontSize=10))
+    # Separate axes keep fast query bars visible beside slower replicated buys.
+    for x, width, phases, title in ((45, 195, ("info", "search"), "Queries (ms)"),
+                                     (320, 145, ("purchase",), "Purchases (ms)")):
+        selected = [row for row in rows if row["phase"] in phases]
+        bars = VerticalBarChart()
+        bars.x, bars.y, bars.width, bars.height = x, 52, width, 150
+        bars.data = [[row["cache_on_ms"] for row in selected], [row["cache_off_ms"] for row in selected]]
+        bars.categoryAxis.categoryNames = [row["phase"] for row in selected]
+        bars.valueAxis.valueMin = 0
+        bars.bars[0].fillColor, bars.bars[1].fillColor = BLUE, colors.HexColor("#dc8a2e")
+        bars.groupSpacing = 12
+        chart.add(bars)
+        chart.add(String(x, 214, title, fontName="Helvetica-Bold", fontSize=10))
+    chart.add(String(18, 234, "Mean successful HTTP latency - independent vertical axes", fontName="Helvetica", fontSize=9))
     chart.add(String(100, 14, "Blue: cache on     Orange: cache off", fontName="Helvetica", fontSize=9))
     renderSVG.drawToFile(chart, str(result / "response-time-comparison.svg"))
     story = [p("Observed performance", "title"), p("Bazar Lab 2 | " + escape(result.name), "sub"),
@@ -147,6 +151,12 @@ def performance(result):
              p("Interpretation", "h"),
              p("Off/on greater than 1 indicates lower latency with cache enabled; less than 1 indicates overhead or run variation. Purchases always execute the full backend protocol and are not served from cache. First reads after writes/invalidation are deliberately misses, so they include backend query cost. No-op begin/end timings measure invalidation/barrier round trips without database mutation. All unsuccessful requests would prevent this comparison from being accepted."),
              PageBreak(), p("Method and consistency evidence", "title"),
+             p("Observed findings", "h"),
+             p("Info and search means were respectively " +
+               ", ".join(f'{next(row for row in rows if row["phase"] == phase)["improvement_percent"]:.1f}%' for phase in ("info", "search")) +
+               " lower with caching in this run. The seven-book dataset is small and host/network overhead remains, so the cache benefit is modest. "
+               "Both purchase modes execute the same replicated write protocol. Their timing difference, and differences between no-op callback phases, "
+               "must not be attributed directly to cached writes; mode order and machine conditions can affect all phases."),
              p("Environment", "h"),
              p(escape(environment["os"]) + "<br/>Logical host CPUs: " + str(environment["logical_cpu_count"]) +
                "<br/>Docker: " + escape(str(environment["docker_server"])) +

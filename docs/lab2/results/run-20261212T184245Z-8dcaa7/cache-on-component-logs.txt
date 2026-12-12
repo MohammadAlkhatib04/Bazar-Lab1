@@ -1,0 +1,880 @@
+order2-1    | 2026-12-12T18:43:01.979256044Z 2026-12-12 18:43:01,979 waitress INFO Serving on http://0.0.0.0:5002
+order2-1    | 2026-12-12T18:43:04.784926345Z 2026-12-12 18:43:04,784 order INFO GET /health -> 200
+order2-1    | 2026-12-12T18:43:05.639805486Z 2026-12-12 18:43:05,639 order INFO GET /internal/replication/state -> 200
+catalog1-1  | 2026-12-12T18:43:01.672315184Z 2026-12-12 18:43:01,672 waitress INFO Serving on http://0.0.0.0:5001
+frontend-1  | 2026-12-12T18:43:05.601189793Z 2026-12-12 18:43:05,600 waitress INFO Serving on http://0.0.0.0:5000
+catalog1-1  | 2026-12-12T18:43:04.425569993Z 2026-12-12 18:43:04,425 catalog INFO GET /health -> 200
+catalog1-1  | 2026-12-12T18:43:05.640193417Z 2026-12-12 18:43:05,640 catalog INFO GET /internal/cluster/ready -> 200
+catalog2-1  | 2026-12-12T18:43:01.837216681Z 2026-12-12 18:43:01,836 waitress INFO Serving on http://0.0.0.0:5001
+frontend-1  | 2026-12-12T18:43:05.640758720Z 2026-12-12 18:43:05,640 cluster-startup INFO Both catalog and both order replicas verified; frontend admitted clients
+frontend-1  | 2026-12-12T18:43:08.419118781Z 2026-12-12 18:43:08,418 frontend INFO GET /ready -> 200
+catalog1-1  | 2026-12-12T18:43:07.651057012Z 2026-12-12 18:43:07,650 catalog INFO GET /health -> 200
+frontend-1  | 2026-12-12T18:43:09.259273968Z 2026-12-12 18:43:09,259 frontend INFO GET /info/1 -> 200
+catalog1-1  | 2026-12-12T18:43:09.228988173Z 2026-12-12 18:43:09,228 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:08.002117177Z 2026-12-12 18:43:08,001 order INFO GET /health -> 200
+catalog1-1  | 2026-12-12T18:43:09.258695719Z 2026-12-12 18:43:09,258 catalog INFO GET /info/1 -> 200
+order2-1    | 2026-12-12T18:43:09.236041613Z 2026-12-12 18:43:09,235 order INFO GET /internal/replication/state -> 200
+catalog1-1  | 2026-12-12T18:43:09.281421357Z 2026-12-12 18:43:09,281 catalog INFO GET /info/3 -> 200
+order2-1    | 2026-12-12T18:43:09.255346670Z 2026-12-12 18:43:09,255 order INFO GET /orders -> 200
+catalog1-1  | 2026-12-12T18:43:09.313941344Z 2026-12-12 18:43:09,313 catalog INFO GET /info/5 -> 200
+order2-1    | 2026-12-12T18:43:09.351291713Z 2026-12-12 18:43:09,351 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:09.262833347Z 2026-12-12 18:43:09,262 frontend INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:09.382067829Z 2026-12-12 18:43:09,381 order INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:01.515177430Z 2026-12-12 18:43:01,514 waitress INFO Serving on http://0.0.0.0:5002
+order2-1    | 2026-12-12T18:43:09.408300364Z 2026-12-12 18:43:09,408 order INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:09.431315239Z 2026-12-12 18:43:09,431 order INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:04.268499887Z 2026-12-12 18:43:04,268 order INFO GET /health -> 200
+order2-1    | 2026-12-12T18:43:09.435889909Z 2026-12-12 18:43:09,435 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:05.638084187Z 2026-12-12 18:43:05,637 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:09.533054697Z 2026-12-12 18:43:09,532 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:07.499730427Z 2026-12-12 18:43:07,499 order INFO GET /health -> 200
+order2-1    | 2026-12-12T18:43:09.565278964Z 2026-12-12 18:43:09,565 order INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:04.609490322Z 2026-12-12 18:43:04,609 catalog INFO GET /health -> 200
+order2-1    | 2026-12-12T18:43:09.595233006Z 2026-12-12 18:43:09,595 order INFO POST /internal/replication/commit -> 200
+catalog1-1  | 2026-12-12T18:43:09.321084865Z 2026-12-12 18:43:09,320 catalog INFO GET /info/7 -> 200
+order2-1    | 2026-12-12T18:43:09.620068290Z 2026-12-12 18:43:09,619 order INFO POST /internal/replication/finalize -> 200
+catalog1-1  | 2026-12-12T18:43:09.447507498Z 2026-12-12 18:43:09,447 catalog INFO POST /update/2 -> 200
+order2-1    | 2026-12-12T18:43:09.624678298Z 2026-12-12 18:43:09,624 order INFO GET /internal/replication/state -> 200
+catalog1-1  | 2026-12-12T18:43:09.467769305Z 2026-12-12 18:43:09,467 catalog INFO GET /info/2 -> 200
+catalog1-1  | 2026-12-12T18:43:09.633856405Z 2026-12-12 18:43:09,633 catalog INFO POST /internal/cluster/purchase/2 -> 201
+order2-1    | 2026-12-12T18:43:09.687479389Z 2026-12-12 18:43:09,687 order INFO POST /purchase/2 -> 201
+catalog1-1  | 2026-12-12T18:43:09.638226110Z 2026-12-12 18:43:09,638 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:05.636136476Z 2026-12-12 18:43:05,635 catalog INFO GET /internal/replication/state -> 200
+catalog1-1  | 2026-12-12T18:43:09.686910889Z 2026-12-12 18:43:09,686 catalog INFO POST /internal/cluster/purchase/2 -> 201
+catalog2-1  | 2026-12-12T18:43:07.841928221Z 2026-12-12 18:43:07,841 catalog INFO GET /health -> 200
+catalog2-1  | 2026-12-12T18:43:09.231641477Z 2026-12-12 18:43:09,231 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:09.262342865Z 2026-12-12 18:43:09,262 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:09.285435720Z 2026-12-12 18:43:09,285 catalog INFO GET /info/4 -> 200
+catalog2-1  | 2026-12-12T18:43:09.317410440Z 2026-12-12 18:43:09,317 catalog INFO GET /info/6 -> 200
+order2-1    | 2026-12-12T18:43:09.695215843Z 2026-12-12 18:43:09,695 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:09.721723781Z 2026-12-12 18:43:09,721 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:09.745982023Z 2026-12-12 18:43:09,744 order INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:09.765819100Z 2026-12-12 18:43:09,765 order INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:09.769793980Z 2026-12-12 18:43:09,769 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:09.827564795Z 2026-12-12 18:43:09,827 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:11.212470613Z 2026-12-12 18:43:11,212 order INFO GET /health -> 200
+order2-1    | 2026-12-12T18:43:11.540214927Z 2026-12-12 18:43:11,539 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:11.605187735Z 2026-12-12 18:43:11,604 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:11.635566650Z 2026-12-12 18:43:11,635 order INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:11.659717623Z 2026-12-12 18:43:11,659 order INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:11.665062308Z 2026-12-12 18:43:11,664 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:11.715554023Z 2026-12-12 18:43:11,715 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:11.749451422Z 2026-12-12 18:43:11,749 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:11.776456440Z 2026-12-12 18:43:11,776 order INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:11.802986158Z 2026-12-12 18:43:11,802 order INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:11.809340990Z 2026-12-12 18:43:11,809 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:11.821862256Z 2026-12-12 18:43:11,821 order INFO POST /purchase/2 -> 201
+order2-1    | 2026-12-12T18:43:11.835180167Z 2026-12-12 18:43:11,835 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:11.863995197Z 2026-12-12 18:43:11,863 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:11.893243519Z 2026-12-12 18:43:11,893 order INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:11.915507856Z 2026-12-12 18:43:11,915 order INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:11.920176482Z 2026-12-12 18:43:11,919 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:11.963663201Z 2026-12-12 18:43:11,963 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:11.996110117Z 2026-12-12 18:43:11,995 order INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:09.233926725Z 2026-12-12 18:43:09,233 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.023282418Z 2026-12-12 18:43:12,023 order INFO POST /internal/replication/commit -> 200
+catalog1-1  | 2026-12-12T18:43:09.781794087Z 2026-12-12 18:43:09,781 catalog INFO POST /update/2 -> 200
+catalog2-1  | 2026-12-12T18:43:09.348323992Z 2026-12-12 18:43:09,348 catalog INFO GET /internal/replication/state -> 200
+catalog1-1  | 2026-12-12T18:43:09.789104479Z 2026-12-12 18:43:09,788 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:09.370915437Z 2026-12-12 18:43:09,370 catalog INFO POST /internal/replication/prepare -> 200
+catalog1-1  | 2026-12-12T18:43:09.964135914Z 2026-12-12 18:43:09,963 catalog INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:09.397369224Z 2026-12-12 18:43:09,397 catalog INFO POST /internal/replication/commit -> 200
+catalog2-1  | 2026-12-12T18:43:09.419287961Z 2026-12-12 18:43:09,419 catalog INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:09.433102396Z 2026-12-12 18:43:09,432 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.043081314Z 2026-12-12 18:43:12,042 order INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:09.252956993Z 2026-12-12 18:43:09,252 order INFO GET /orders -> 200
+catalog2-1  | 2026-12-12T18:43:09.448062322Z 2026-12-12 18:43:09,447 catalog INFO POST /update/2 -> 200
+catalog2-1  | 2026-12-12T18:43:09.499355948Z 2026-12-12 18:43:09,499 catalog INFO GET /search/distributed systems -> 200
+catalog1-1  | 2026-12-12T18:43:10.881778424Z 2026-12-12 18:43:10,881 catalog INFO GET /health -> 200
+catalog1-1  | 2026-12-12T18:43:11.674171036Z 2026-12-12 18:43:11,673 catalog INFO POST /internal/cluster/purchase/2 -> 201
+catalog2-1  | 2026-12-12T18:43:09.530004623Z 2026-12-12 18:43:09,529 catalog INFO GET /internal/replication/state -> 200
+catalog1-1  | 2026-12-12T18:43:11.821199956Z 2026-12-12 18:43:11,821 catalog INFO POST /internal/cluster/purchase/2 -> 201
+order2-1    | 2026-12-12T18:43:12.047222221Z 2026-12-12 18:43:12,047 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:09.553143275Z 2026-12-12 18:43:09,552 catalog INFO POST /internal/replication/prepare -> 200
+frontend-1  | 2026-12-12T18:43:09.281853052Z 2026-12-12 18:43:09,281 frontend INFO GET /info/3 -> 200
+frontend-1  | 2026-12-12T18:43:09.285825621Z 2026-12-12 18:43:09,285 frontend INFO GET /info/4 -> 200
+catalog1-1  | 2026-12-12T18:43:11.826025342Z 2026-12-12 18:43:11,825 catalog INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:12.056823389Z 2026-12-12 18:43:12,056 order INFO POST /purchase/2 -> 201
+catalog1-1  | 2026-12-12T18:43:11.930154998Z 2026-12-12 18:43:11,929 catalog INFO POST /internal/cluster/purchase/2 -> 201
+catalog1-1  | 2026-12-12T18:43:12.056372794Z 2026-12-12 18:43:12,056 catalog INFO POST /internal/cluster/purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:09.314055527Z 2026-12-12 18:43:09,313 frontend INFO GET /info/5 -> 200
+order1-1    | 2026-12-12T18:43:09.349731797Z 2026-12-12 18:43:09,349 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:09.317905152Z 2026-12-12 18:43:09,317 frontend INFO GET /info/6 -> 200
+order2-1    | 2026-12-12T18:43:12.068740028Z 2026-12-12 18:43:12,068 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:09.376040460Z 2026-12-12 18:43:09,375 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:12.105653360Z 2026-12-12 18:43:12,105 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:12.137082940Z 2026-12-12 18:43:12,136 order INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:12.156848989Z 2026-12-12 18:43:12,156 order INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:12.161437951Z 2026-12-12 18:43:12,161 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:09.579657318Z 2026-12-12 18:43:09,579 catalog INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:09.321424595Z 2026-12-12 18:43:09,321 frontend INFO GET /info/7 -> 200
+frontend-1  | 2026-12-12T18:43:09.352871346Z 2026-12-12 18:43:09,352 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:09.360388866Z 2026-12-12 18:43:09,360 frontend INFO POST /internal/cache/begin -> 200
+order1-1    | 2026-12-12T18:43:09.402750465Z 2026-12-12 18:43:09,402 order INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:09.441351929Z 2026-12-12 18:43:09,441 frontend INFO POST /internal/cache/end -> 200
+order1-1    | 2026-12-12T18:43:09.425149017Z 2026-12-12 18:43:09,425 order INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:09.607789641Z 2026-12-12 18:43:09,607 catalog INFO POST /internal/replication/finalize -> 200
+catalog1-1  | 2026-12-12T18:43:12.060353242Z 2026-12-12 18:43:12,060 catalog INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:09.434556628Z 2026-12-12 18:43:09,434 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:09.531647416Z 2026-12-12 18:43:09,531 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:09.558974951Z 2026-12-12 18:43:09,558 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:12.185616576Z 2026-12-12 18:43:12,185 order INFO GET /internal/replication/state -> 200
+catalog1-1  | 2026-12-12T18:43:12.171863122Z 2026-12-12 18:43:12,171 catalog INFO POST /internal/cluster/purchase/2 -> 201
+catalog1-1  | 2026-12-12T18:43:12.277507172Z 2026-12-12 18:43:12,277 catalog INFO POST /internal/cluster/purchase/2 -> 201
+order1-1    | 2026-12-12T18:43:09.588904332Z 2026-12-12 18:43:09,588 order INFO POST /internal/replication/commit -> 200
+catalog2-1  | 2026-12-12T18:43:09.621945205Z 2026-12-12 18:43:09,621 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.213503068Z 2026-12-12 18:43:12,213 order INFO POST /internal/replication/prepare -> 200
+frontend-1  | 2026-12-12T18:43:09.448505202Z 2026-12-12 18:43:09,448 frontend INFO POST /update/2 -> 200
+catalog1-1  | 2026-12-12T18:43:12.281616005Z 2026-12-12 18:43:12,281 catalog INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:09.614173155Z 2026-12-12 18:43:09,614 order INFO POST /internal/replication/finalize -> 200
+catalog1-1  | 2026-12-12T18:43:12.377490720Z 2026-12-12 18:43:12,377 catalog INFO POST /internal/cluster/purchase/2 -> 201
+order1-1    | 2026-12-12T18:43:09.623329824Z 2026-12-12 18:43:09,623 order INFO GET /internal/replication/state -> 200
+catalog1-1  | 2026-12-12T18:43:12.472282391Z 2026-12-12 18:43:12,472 catalog INFO POST /internal/cluster/purchase/2 -> 201
+order1-1    | 2026-12-12T18:43:09.634375380Z 2026-12-12 18:43:09,634 order INFO POST /purchase/2 -> 201
+order1-1    | 2026-12-12T18:43:09.693851378Z 2026-12-12 18:43:09,693 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:09.468257311Z 2026-12-12 18:43:09,468 frontend INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:12.241042210Z 2026-12-12 18:43:12,240 order INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:09.481305646Z 2026-12-12 18:43:09,481 frontend INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:12.262159632Z 2026-12-12 18:43:12,261 order INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:12.266976742Z 2026-12-12 18:43:12,266 order INFO GET /internal/replication/state -> 200
+catalog1-1  | 2026-12-12T18:43:12.476175166Z 2026-12-12 18:43:12,476 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:09.663081649Z 2026-12-12 18:43:09,662 catalog INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:09.692340888Z 2026-12-12 18:43:09,692 catalog INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:09.499805184Z 2026-12-12 18:43:09,499 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:09.710315317Z 2026-12-12 18:43:09,710 catalog INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:09.734338625Z 2026-12-12 18:43:09,734 catalog INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:09.715397068Z 2026-12-12 18:43:09,715 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:12.277965024Z 2026-12-12 18:43:12,277 order INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:09.501975335Z 2026-12-12 18:43:09,501 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:09.755571402Z 2026-12-12 18:43:09,755 catalog INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:09.534556366Z 2026-12-12 18:43:09,534 frontend INFO POST /internal/cache/begin -> 200
+order1-1    | 2026-12-12T18:43:09.738980484Z 2026-12-12 18:43:09,738 order INFO POST /internal/replication/commit -> 200
+catalog2-1  | 2026-12-12T18:43:09.767422035Z 2026-12-12 18:43:09,767 catalog INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:09.760644133Z 2026-12-12 18:43:09,760 order INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:09.786075899Z 2026-12-12 18:43:09,785 catalog INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:09.768586618Z 2026-12-12 18:43:09,768 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:09.812142608Z 2026-12-12 18:43:09,811 catalog INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:09.814675912Z 2026-12-12 18:43:09,814 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:11.062926061Z 2026-12-12 18:43:11,062 catalog INFO GET /health -> 200
+order1-1    | 2026-12-12T18:43:10.724850991Z 2026-12-12 18:43:10,724 order INFO GET /health -> 200
+order1-1    | 2026-12-12T18:43:11.538681930Z 2026-12-12 18:43:11,538 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:11.597442478Z 2026-12-12 18:43:11,597 order INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:11.629669425Z 2026-12-12 18:43:11,629 order INFO POST /internal/replication/commit -> 200
+catalog1-1  | 2026-12-12T18:43:12.562900832Z 2026-12-12 18:43:12,562 catalog INFO POST /internal/cluster/purchase/2 -> 201
+order1-1    | 2026-12-12T18:43:11.654204066Z 2026-12-12 18:43:11,654 order INFO POST /internal/replication/finalize -> 200
+catalog1-1  | 2026-12-12T18:43:12.651092501Z 2026-12-12 18:43:12,650 catalog INFO POST /internal/cluster/purchase/2 -> 201
+catalog2-1  | 2026-12-12T18:43:11.537304224Z 2026-12-12 18:43:11,537 catalog INFO GET /internal/replication/state -> 200
+catalog1-1  | 2026-12-12T18:43:12.655066736Z 2026-12-12 18:43:12,654 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:11.589704378Z 2026-12-12 18:43:11,589 catalog INFO POST /internal/replication/prepare -> 200
+catalog1-1  | 2026-12-12T18:43:12.765749491Z 2026-12-12 18:43:12,765 catalog INFO POST /internal/cluster/purchase/2 -> 201
+catalog2-1  | 2026-12-12T18:43:11.622690613Z 2026-12-12 18:43:11,622 catalog INFO POST /internal/replication/commit -> 200
+catalog1-1  | 2026-12-12T18:43:12.864639406Z 2026-12-12 18:43:12,864 catalog INFO POST /internal/cluster/purchase/2 -> 201
+catalog1-1  | 2026-12-12T18:43:12.868659512Z 2026-12-12 18:43:12,868 catalog INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:11.663558790Z 2026-12-12 18:43:11,663 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:11.674729701Z 2026-12-12 18:43:11,674 order INFO POST /purchase/2 -> 201
+catalog2-1  | 2026-12-12T18:43:11.646832883Z 2026-12-12 18:43:11,646 catalog INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:09.541470680Z 2026-12-12 18:43:09,541 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:09.629432038Z 2026-12-12 18:43:09,629 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:09.634964673Z 2026-12-12 18:43:09,634 frontend INFO POST /purchase/2 -> 201
+order2-1    | 2026-12-12T18:43:12.290298014Z 2026-12-12 18:43:12,290 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:09.638670679Z 2026-12-12 18:43:09,638 frontend INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:12.319802161Z 2026-12-12 18:43:12,319 order INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:11.661978410Z 2026-12-12 18:43:11,661 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:11.693413458Z 2026-12-12 18:43:11,693 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:11.711764446Z 2026-12-12 18:43:11,711 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:11.736533417Z 2026-12-12 18:43:11,736 catalog INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:12.343863810Z 2026-12-12 18:43:12,343 order INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:09.663517961Z 2026-12-12 18:43:09,663 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:11.713722961Z 2026-12-12 18:43:11,713 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:09.687828963Z 2026-12-12 18:43:09,687 frontend INFO POST /purchase/2 -> 201
+order1-1    | 2026-12-12T18:43:11.742672148Z 2026-12-12 18:43:11,742 order INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:11.764604136Z 2026-12-12 18:43:11,764 catalog INFO POST /internal/replication/commit -> 200
+catalog1-1  | 2026-12-12T18:43:12.956995386Z 2026-12-12 18:43:12,956 catalog INFO POST /internal/cluster/purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:09.696591864Z 2026-12-12 18:43:09,696 frontend INFO POST /internal/cache/begin -> 200
+catalog1-1  | 2026-12-12T18:43:13.062395476Z 2026-12-12 18:43:13,062 catalog INFO POST /internal/cluster/purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:09.701761729Z 2026-12-12 18:43:09,701 frontend INFO POST /internal/cache/begin -> 200
+order1-1    | 2026-12-12T18:43:11.770695093Z 2026-12-12 18:43:11,770 order INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:11.795846075Z 2026-12-12 18:43:11,795 order INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:11.786870238Z 2026-12-12 18:43:11,786 catalog INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:11.805732883Z 2026-12-12 18:43:11,805 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.364625476Z 2026-12-12 18:43:12,364 order INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:11.832203501Z 2026-12-12 18:43:11,832 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.368920362Z 2026-12-12 18:43:12,368 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.390659162Z 2026-12-12 18:43:12,390 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:11.851962204Z 2026-12-12 18:43:11,851 catalog INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:11.880679286Z 2026-12-12 18:43:11,880 catalog INFO POST /internal/replication/commit -> 200
+catalog2-1  | 2026-12-12T18:43:11.904081823Z 2026-12-12 18:43:11,903 catalog INFO POST /internal/replication/finalize -> 200
+catalog1-1  | 2026-12-12T18:43:13.088253289Z 2026-12-12 18:43:13,088 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:09.775702445Z 2026-12-12 18:43:09,775 frontend INFO POST /internal/cache/end -> 200
+catalog1-1  | 2026-12-12T18:43:13.188608990Z 2026-12-12 18:43:13,188 catalog INFO POST /internal/cluster/purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:09.782352357Z 2026-12-12 18:43:09,782 frontend INFO POST /update/2 -> 200
+catalog1-1  | 2026-12-12T18:43:13.323825460Z 2026-12-12 18:43:13,323 catalog INFO POST /internal/cluster/purchase/2 -> 201
+catalog1-1  | 2026-12-12T18:43:13.343010505Z 2026-12-12 18:43:13,342 catalog INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:12.417262249Z 2026-12-12 18:43:12,417 order INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:11.807685517Z 2026-12-12 18:43:11,807 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.441203968Z 2026-12-12 18:43:12,441 order INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:11.833759782Z 2026-12-12 18:43:11,833 order INFO GET /internal/replication/state -> 200
+catalog1-1  | 2026-12-12T18:43:13.469747712Z 2026-12-12 18:43:13,469 catalog INFO POST /internal/cluster/purchase/2 -> 201
+order2-1    | 2026-12-12T18:43:12.459446248Z 2026-12-12 18:43:12,459 order INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:11.917418150Z 2026-12-12 18:43:11,917 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.463609866Z 2026-12-12 18:43:12,463 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:11.934721922Z 2026-12-12 18:43:11,934 catalog INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:11.857649675Z 2026-12-12 18:43:11,857 order INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:11.960761184Z 2026-12-12 18:43:11,960 catalog INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:11.887227577Z 2026-12-12 18:43:11,887 order INFO POST /internal/replication/commit -> 200
+catalog2-1  | 2026-12-12T18:43:11.984549406Z 2026-12-12 18:43:11,984 catalog INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:11.909755276Z 2026-12-12 18:43:11,909 order INFO POST /internal/replication/finalize -> 200
+catalog1-1  | 2026-12-12T18:43:13.587098950Z 2026-12-12 18:43:13,586 catalog INFO POST /internal/cluster/purchase/2 -> 201
+catalog1-1  | 2026-12-12T18:43:13.591492806Z 2026-12-12 18:43:13,591 catalog INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:11.918868414Z 2026-12-12 18:43:11,918 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.010983331Z 2026-12-12 18:43:12,010 catalog INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:11.930697149Z 2026-12-12 18:43:11,930 order INFO POST /purchase/2 -> 201
+catalog2-1  | 2026-12-12T18:43:12.033565819Z 2026-12-12 18:43:12,033 catalog INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:11.962174245Z 2026-12-12 18:43:11,962 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.044726809Z 2026-12-12 18:43:12,044 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.065765782Z 2026-12-12 18:43:12,065 catalog INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:11.989903851Z 2026-12-12 18:43:11,989 order INFO POST /internal/replication/prepare -> 200
+frontend-1  | 2026-12-12T18:43:09.786490155Z 2026-12-12 18:43:09,786 frontend INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:12.017336702Z 2026-12-12 18:43:12,017 order INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:09.944599370Z 2026-12-12 18:43:09,944 frontend INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:12.038359964Z 2026-12-12 18:43:12,038 order INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:09.964601868Z 2026-12-12 18:43:09,964 frontend INFO GET /search/distributed systems -> 200
+catalog1-1  | 2026-12-12T18:43:13.699542495Z 2026-12-12 18:43:13,699 catalog INFO POST /internal/cluster/purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:09.966752182Z 2026-12-12 18:43:09,966 frontend INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:12.045926075Z 2026-12-12 18:43:12,045 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.472645381Z 2026-12-12 18:43:12,472 order INFO POST /purchase/2 -> 201
+order2-1    | 2026-12-12T18:43:12.483852911Z 2026-12-12 18:43:12,483 order INFO GET /internal/replication/state -> 200
+catalog1-1  | 2026-12-12T18:43:13.808649759Z 2026-12-12 18:43:13,808 catalog INFO POST /internal/cluster/purchase/2 -> 201
+order2-1    | 2026-12-12T18:43:12.511157527Z 2026-12-12 18:43:12,510 order INFO POST /internal/replication/prepare -> 200
+catalog1-1  | 2026-12-12T18:43:13.813025178Z 2026-12-12 18:43:13,812 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:09.968389511Z 2026-12-12 18:43:09,968 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:09.995241879Z 2026-12-12 18:43:09,994 frontend INFO GET /search/distributed systems -> 200
+order2-1    | 2026-12-12T18:43:12.531972637Z 2026-12-12 18:43:12,531 order INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:10.010955730Z 2026-12-12 18:43:10,010 frontend INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:12.550942748Z 2026-12-12 18:43:12,550 order INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:12.067322642Z 2026-12-12 18:43:12,067 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:12.094843728Z 2026-12-12 18:43:12,093 order INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:12.131348191Z 2026-12-12 18:43:12,131 order INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:10.013339687Z 2026-12-12 18:43:10,013 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:12.151943203Z 2026-12-12 18:43:12,151 order INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:10.015307185Z 2026-12-12 18:43:10,015 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.017142643Z 2026-12-12 18:43:10,016 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.029113369Z 2026-12-12 18:43:10,028 frontend INFO GET /info/2 -> 200
+catalog1-1  | 2026-12-12T18:43:13.842358094Z 2026-12-12 18:43:13,842 catalog INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:12.555066286Z 2026-12-12 18:43:12,554 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.031021771Z 2026-12-12 18:43:10,030 frontend INFO GET /search/distributed systems -> 200
+catalog1-1  | 2026-12-12T18:43:13.903915522Z 2026-12-12 18:43:13,903 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.032651910Z 2026-12-12 18:43:10,032 frontend INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:12.160116548Z 2026-12-12 18:43:12,159 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.034343721Z 2026-12-12 18:43:10,034 frontend INFO GET /search/distributed systems -> 200
+order2-1    | 2026-12-12T18:43:12.574093663Z 2026-12-12 18:43:12,573 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.049474189Z 2026-12-12 18:43:10,049 frontend INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:12.172324462Z 2026-12-12 18:43:12,172 order INFO POST /purchase/2 -> 201
+order2-1    | 2026-12-12T18:43:12.597704572Z 2026-12-12 18:43:12,597 order INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:12.184100338Z 2026-12-12 18:43:12,183 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.051330822Z 2026-12-12 18:43:10,051 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:12.207599819Z 2026-12-12 18:43:12,207 order INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:12.234485508Z 2026-12-12 18:43:12,234 order INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:12.620993844Z 2026-12-12 18:43:12,620 order INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:12.256891824Z 2026-12-12 18:43:12,256 order INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:12.265598067Z 2026-12-12 18:43:12,265 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:12.288891250Z 2026-12-12 18:43:12,288 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.052959241Z 2026-12-12 18:43:10,052 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:12.085572958Z 2026-12-12 18:43:12,085 catalog INFO POST /internal/replication/prepare -> 200
+catalog1-1  | 2026-12-12T18:43:13.918983178Z 2026-12-12 18:43:13,918 catalog INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:12.638852071Z 2026-12-12 18:43:12,638 order INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:12.642820097Z 2026-12-12 18:43:12,642 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:12.314740268Z 2026-12-12 18:43:12,314 order INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:12.338383502Z 2026-12-12 18:43:12,338 order INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:12.357665612Z 2026-12-12 18:43:12,357 order INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:12.126057486Z 2026-12-12 18:43:12,125 catalog INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:10.079612417Z 2026-12-12 18:43:10,079 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:12.147018441Z 2026-12-12 18:43:12,146 catalog INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:12.651499060Z 2026-12-12 18:43:12,651 order INFO POST /purchase/2 -> 201
+catalog2-1  | 2026-12-12T18:43:12.158736386Z 2026-12-12 18:43:12,158 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.685835608Z 2026-12-12 18:43:12,685 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.176095540Z 2026-12-12 18:43:12,175 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.094088552Z 2026-12-12 18:43:10,093 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:12.182663719Z 2026-12-12 18:43:12,182 catalog INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:12.367646048Z 2026-12-12 18:43:12,367 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.202060534Z 2026-12-12 18:43:12,201 catalog INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:12.377966651Z 2026-12-12 18:43:12,377 order INFO POST /purchase/2 -> 201
+catalog2-1  | 2026-12-12T18:43:12.226972058Z 2026-12-12 18:43:12,226 catalog INFO POST /internal/replication/commit -> 200
+catalog2-1  | 2026-12-12T18:43:12.251727851Z 2026-12-12 18:43:12,251 catalog INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:10.096377303Z 2026-12-12 18:43:10,096 frontend INFO GET /search/distributed systems -> 200
+order2-1    | 2026-12-12T18:43:12.713007122Z 2026-12-12 18:43:12,712 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:12.733803843Z 2026-12-12 18:43:12,733 order INFO POST /internal/replication/commit -> 200
+catalog1-1  | 2026-12-12T18:43:13.958565143Z 2026-12-12 18:43:13,958 catalog INFO GET /info/2 -> 200
+catalog1-1  | 2026-12-12T18:43:13.988241854Z 2026-12-12 18:43:13,988 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.109612621Z 2026-12-12 18:43:10,109 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.125052852Z 2026-12-12 18:43:10,124 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:12.389189732Z 2026-12-12 18:43:12,389 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.127037006Z 2026-12-12 18:43:10,126 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.139835537Z 2026-12-12 18:43:10,139 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:12.411664657Z 2026-12-12 18:43:12,411 order INFO POST /internal/replication/prepare -> 200
+catalog1-1  | 2026-12-12T18:43:14.028358599Z 2026-12-12 18:43:14,028 catalog INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:12.436288674Z 2026-12-12 18:43:12,436 order INFO POST /internal/replication/commit -> 200
+catalog1-1  | 2026-12-12T18:43:14.068988891Z 2026-12-12 18:43:14,068 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.141604239Z 2026-12-12 18:43:10,141 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:12.264214889Z 2026-12-12 18:43:12,264 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.287227175Z 2026-12-12 18:43:12,287 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.307636249Z 2026-12-12 18:43:12,307 catalog INFO POST /internal/replication/prepare -> 200
+catalog1-1  | 2026-12-12T18:43:14.111041048Z 2026-12-12 18:43:14,110 catalog INFO GET /health -> 200
+catalog1-1  | 2026-12-12T18:43:14.125696079Z 2026-12-12 18:43:14,125 catalog INFO GET /info/2 -> 200
+catalog1-1  | 2026-12-12T18:43:14.139275899Z 2026-12-12 18:43:14,139 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.162416696Z 2026-12-12 18:43:10,162 frontend INFO GET /search/distributed systems -> 200
+catalog1-1  | 2026-12-12T18:43:14.151995304Z 2026-12-12 18:43:14,151 catalog INFO GET /info/2 -> 200
+catalog1-1  | 2026-12-12T18:43:14.183630063Z 2026-12-12 18:43:14,183 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.752728413Z 2026-12-12 18:43:12,752 order INFO POST /internal/replication/finalize -> 200
+catalog1-1  | 2026-12-12T18:43:14.192848612Z 2026-12-12 18:43:14,192 catalog INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:12.756646975Z 2026-12-12 18:43:12,756 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.164242546Z 2026-12-12 18:43:10,164 frontend INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:12.777535923Z 2026-12-12 18:43:12,777 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.165914062Z 2026-12-12 18:43:10,165 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:12.332606652Z 2026-12-12 18:43:12,332 catalog INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:10.167793339Z 2026-12-12 18:43:10,167 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.169516510Z 2026-12-12 18:43:10,169 frontend INFO GET /search/distributed systems -> 200
+order2-1    | 2026-12-12T18:43:12.805037138Z 2026-12-12 18:43:12,804 order INFO POST /internal/replication/prepare -> 200
+frontend-1  | 2026-12-12T18:43:10.171095497Z 2026-12-12 18:43:10,170 frontend INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:12.827613815Z 2026-12-12 18:43:12,827 order INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:12.454802486Z 2026-12-12 18:43:12,454 order INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:12.851532402Z 2026-12-12 18:43:12,851 order INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:12.352879285Z 2026-12-12 18:43:12,352 catalog INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:10.172760501Z 2026-12-12 18:43:10,172 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:12.366288392Z 2026-12-12 18:43:12,366 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.381831811Z 2026-12-12 18:43:12,381 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:12.387707087Z 2026-12-12 18:43:12,387 catalog INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.174377464Z 2026-12-12 18:43:10,174 frontend INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:12.462344787Z 2026-12-12 18:43:12,462 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.176043630Z 2026-12-12 18:43:10,175 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:12.482647894Z 2026-12-12 18:43:12,482 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.406563040Z 2026-12-12 18:43:12,406 catalog INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:12.430381585Z 2026-12-12 18:43:12,430 catalog INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:10.177769257Z 2026-12-12 18:43:10,177 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.179706734Z 2026-12-12 18:43:10,179 frontend INFO GET /search/distributed systems -> 200
+order2-1    | 2026-12-12T18:43:12.855730177Z 2026-12-12 18:43:12,855 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:12.506060825Z 2026-12-12 18:43:12,505 order INFO POST /internal/replication/prepare -> 200
+frontend-1  | 2026-12-12T18:43:10.181376828Z 2026-12-12 18:43:10,181 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:12.449945846Z 2026-12-12 18:43:12,449 catalog INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:10.182968419Z 2026-12-12 18:43:10,182 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:12.461129423Z 2026-12-12 18:43:12,460 catalog INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.184676217Z 2026-12-12 18:43:10,184 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.186405343Z 2026-12-12 18:43:10,186 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:12.527325686Z 2026-12-12 18:43:12,527 order INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:12.546381363Z 2026-12-12 18:43:12,546 order INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:10.188058156Z 2026-12-12 18:43:10,187 frontend INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:12.553829174Z 2026-12-12 18:43:12,553 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.865086104Z 2026-12-12 18:43:12,864 order INFO POST /purchase/2 -> 201
+order1-1    | 2026-12-12T18:43:12.563276751Z 2026-12-12 18:43:12,563 order INFO POST /purchase/2 -> 201
+order1-1    | 2026-12-12T18:43:12.572852343Z 2026-12-12 18:43:12,572 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.189680863Z 2026-12-12 18:43:10,189 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.191297679Z 2026-12-12 18:43:10,191 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.193064634Z 2026-12-12 18:43:10,192 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:12.481319415Z 2026-12-12 18:43:12,481 catalog INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.194828464Z 2026-12-12 18:43:10,194 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.196500519Z 2026-12-12 18:43:10,196 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.198133663Z 2026-12-12 18:43:10,198 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.223586495Z 2026-12-12 18:43:10,223 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.239515609Z 2026-12-12 18:43:10,239 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.241384630Z 2026-12-12 18:43:10,241 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:12.501411284Z 2026-12-12 18:43:12,501 catalog INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:12.522808853Z 2026-12-12 18:43:12,522 catalog INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:10.243285258Z 2026-12-12 18:43:10,243 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:12.540788341Z 2026-12-12 18:43:12,540 catalog INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:10.255612613Z 2026-12-12 18:43:10,255 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:12.552589836Z 2026-12-12 18:43:12,552 catalog INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.257385771Z 2026-12-12 18:43:10,257 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:12.566766334Z 2026-12-12 18:43:12,566 catalog INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:12.592900854Z 2026-12-12 18:43:12,592 order INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:12.571585076Z 2026-12-12 18:43:12,571 catalog INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:12.616396451Z 2026-12-12 18:43:12,616 order INFO POST /internal/replication/commit -> 200
+catalog2-1  | 2026-12-12T18:43:12.588593772Z 2026-12-12 18:43:12,588 catalog INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:12.634170059Z 2026-12-12 18:43:12,634 order INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:12.876655546Z 2026-12-12 18:43:12,876 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.611882384Z 2026-12-12 18:43:12,611 catalog INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:12.902873639Z 2026-12-12 18:43:12,902 order INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:12.641627634Z 2026-12-12 18:43:12,641 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.925060940Z 2026-12-12 18:43:12,924 order INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:10.259209879Z 2026-12-12 18:43:10,259 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:12.629438214Z 2026-12-12 18:43:12,628 catalog INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:12.944276421Z 2026-12-12 18:43:12,944 order INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:12.640451490Z 2026-12-12 18:43:12,640 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.948419264Z 2026-12-12 18:43:12,948 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.682763486Z 2026-12-12 18:43:12,682 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:12.982750903Z 2026-12-12 18:43:12,982 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.271666142Z 2026-12-12 18:43:10,271 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.295427883Z 2026-12-12 18:43:10,295 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:12.684488635Z 2026-12-12 18:43:12,684 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.297239501Z 2026-12-12 18:43:10,297 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.299075124Z 2026-12-12 18:43:10,298 frontend INFO GET /search/distributed systems -> 200
+order2-1    | 2026-12-12T18:43:13.009470708Z 2026-12-12 18:43:13,009 order INFO POST /internal/replication/prepare -> 200
+frontend-1  | 2026-12-12T18:43:10.300770904Z 2026-12-12 18:43:10,300 frontend INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:12.707406943Z 2026-12-12 18:43:12,707 order INFO POST /internal/replication/prepare -> 200
+frontend-1  | 2026-12-12T18:43:10.302706360Z 2026-12-12 18:43:10,302 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:12.729581311Z 2026-12-12 18:43:12,729 order INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:12.748567787Z 2026-12-12 18:43:12,748 order INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:12.702730278Z 2026-12-12 18:43:12,702 catalog INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:13.030925887Z 2026-12-12 18:43:13,030 order INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:13.048249048Z 2026-12-12 18:43:13,048 order INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:13.052599146Z 2026-12-12 18:43:13,052 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:13.062811835Z 2026-12-12 18:43:13,062 order INFO POST /purchase/2 -> 201
+order1-1    | 2026-12-12T18:43:12.755486363Z 2026-12-12 18:43:12,755 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:13.109078094Z 2026-12-12 18:43:13,108 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:12.766153253Z 2026-12-12 18:43:12,766 order INFO POST /purchase/2 -> 201
+order2-1    | 2026-12-12T18:43:13.135477659Z 2026-12-12 18:43:13,135 order INFO POST /internal/replication/prepare -> 200
+frontend-1  | 2026-12-12T18:43:10.304382191Z 2026-12-12 18:43:10,304 frontend INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:12.776306303Z 2026-12-12 18:43:12,776 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:12.799001157Z 2026-12-12 18:43:12,798 order INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:12.724712496Z 2026-12-12 18:43:12,724 catalog INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:13.158333717Z 2026-12-12 18:43:13,158 order INFO POST /internal/replication/commit -> 200
+catalog2-1  | 2026-12-12T18:43:12.743867252Z 2026-12-12 18:43:12,743 catalog INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:13.176654206Z 2026-12-12 18:43:13,176 order INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:12.823136925Z 2026-12-12 18:43:12,822 order INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:12.846921984Z 2026-12-12 18:43:12,846 order INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:12.854486555Z 2026-12-12 18:43:12,854 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.754271550Z 2026-12-12 18:43:12,754 catalog INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:12.875251548Z 2026-12-12 18:43:12,875 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.769802018Z 2026-12-12 18:43:12,769 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.306016271Z 2026-12-12 18:43:10,305 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:12.774896249Z 2026-12-12 18:43:12,774 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:13.180770603Z 2026-12-12 18:43:13,180 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:12.898104666Z 2026-12-12 18:43:12,897 order INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:12.793765274Z 2026-12-12 18:43:12,793 catalog INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:12.920325983Z 2026-12-12 18:43:12,920 order INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:13.200315713Z 2026-12-12 18:43:13,200 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:12.939441078Z 2026-12-12 18:43:12,939 order INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:13.226298811Z 2026-12-12 18:43:13,226 order INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:12.947238138Z 2026-12-12 18:43:12,947 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:12.957394172Z 2026-12-12 18:43:12,957 order INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:10.307711171Z 2026-12-12 18:43:10,307 frontend INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:12.981392787Z 2026-12-12 18:43:12,981 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.309263615Z 2026-12-12 18:43:10,309 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:13.003555096Z 2026-12-12 18:43:13,003 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:13.250621965Z 2026-12-12 18:43:13,250 order INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:13.026240432Z 2026-12-12 18:43:13,026 order INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:10.311121484Z 2026-12-12 18:43:10,311 frontend INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:13.043941936Z 2026-12-12 18:43:13,043 order INFO POST /internal/replication/finalize -> 200
+order2-1    | 2026-12-12T18:43:13.269235472Z 2026-12-12 18:43:13,269 order INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:13.051260987Z 2026-12-12 18:43:13,051 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.312816799Z 2026-12-12 18:43:10,312 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:13.107724895Z 2026-12-12 18:43:13,107 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:13.273336936Z 2026-12-12 18:43:13,273 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:13.130566206Z 2026-12-12 18:43:13,130 order INFO POST /internal/replication/prepare -> 200
+frontend-1  | 2026-12-12T18:43:10.327321125Z 2026-12-12 18:43:10,327 frontend INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:13.152252919Z 2026-12-12 18:43:13,152 order INFO POST /internal/replication/commit -> 200
+catalog2-1  | 2026-12-12T18:43:12.818299322Z 2026-12-12 18:43:12,817 catalog INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:10.329213766Z 2026-12-12 18:43:10,329 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.330920440Z 2026-12-12 18:43:10,330 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.332618406Z 2026-12-12 18:43:10,332 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:13.171684732Z 2026-12-12 18:43:13,171 order INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:13.179564652Z 2026-12-12 18:43:13,179 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.334169124Z 2026-12-12 18:43:10,334 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:12.842772084Z 2026-12-12 18:43:12,841 catalog INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:12.853179409Z 2026-12-12 18:43:12,853 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:13.324521356Z 2026-12-12 18:43:13,324 order INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:10.335887329Z 2026-12-12 18:43:10,335 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:12.873915888Z 2026-12-12 18:43:12,873 catalog INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:13.188998992Z 2026-12-12 18:43:13,188 order INFO POST /purchase/2 -> 201
+order2-1    | 2026-12-12T18:43:13.380664993Z 2026-12-12 18:43:13,380 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.893411948Z 2026-12-12 18:43:12,893 catalog INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:13.199048617Z 2026-12-12 18:43:13,198 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.915775136Z 2026-12-12 18:43:12,915 catalog INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:13.219975348Z 2026-12-12 18:43:13,219 order INFO POST /internal/replication/prepare -> 200
+frontend-1  | 2026-12-12T18:43:10.358434247Z 2026-12-12 18:43:10,358 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.374082264Z 2026-12-12 18:43:10,373 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.390451873Z 2026-12-12 18:43:10,390 frontend INFO GET /info/2 -> 200
+order1-1    | 2026-12-12T18:43:13.245220033Z 2026-12-12 18:43:13,245 order INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:13.264092602Z 2026-12-12 18:43:13,263 order INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:13.272123109Z 2026-12-12 18:43:13,271 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:13.379165599Z 2026-12-12 18:43:13,378 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:13.403923165Z 2026-12-12 18:43:13,403 order INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:13.430089545Z 2026-12-12 18:43:13,429 order INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:10.392609814Z 2026-12-12 18:43:10,392 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:13.451305663Z 2026-12-12 18:43:13,450 order INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:12.935121879Z 2026-12-12 18:43:12,934 catalog INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:12.945912405Z 2026-12-12 18:43:12,945 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.961036224Z 2026-12-12 18:43:12,960 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:12.980016600Z 2026-12-12 18:43:12,979 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:12.998746601Z 2026-12-12 18:43:12,998 catalog INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:13.021542648Z 2026-12-12 18:43:13,021 catalog INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:13.459548186Z 2026-12-12 18:43:13,459 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:13.039035495Z 2026-12-12 18:43:13,038 catalog INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:10.405520571Z 2026-12-12 18:43:10,405 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.421227692Z 2026-12-12 18:43:10,421 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:13.470138354Z 2026-12-12 18:43:13,470 order INFO POST /purchase/2 -> 201
+order1-1    | 2026-12-12T18:43:13.500881570Z 2026-12-12 18:43:13,500 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:13.049869079Z 2026-12-12 18:43:13,049 catalog INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:13.523951406Z 2026-12-12 18:43:13,523 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:13.409222546Z 2026-12-12 18:43:13,409 order INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:13.106384216Z 2026-12-12 18:43:13,106 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:13.125343084Z 2026-12-12 18:43:13,125 catalog INFO POST /internal/replication/prepare -> 200
+order1-1    | 2026-12-12T18:43:13.548293434Z 2026-12-12 18:43:13,548 order INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:13.435654237Z 2026-12-12 18:43:13,435 order INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:13.567634447Z 2026-12-12 18:43:13,567 order INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:13.576930187Z 2026-12-12 18:43:13,576 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:13.610546715Z 2026-12-12 18:43:13,610 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:13.456833453Z 2026-12-12 18:43:13,456 order INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:10.437435499Z 2026-12-12 18:43:10,437 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.439499781Z 2026-12-12 18:43:10,439 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.441108146Z 2026-12-12 18:43:10,441 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.442906464Z 2026-12-12 18:43:10,442 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:13.636451751Z 2026-12-12 18:43:13,636 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:13.460703958Z 2026-12-12 18:43:13,460 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:13.502153556Z 2026-12-12 18:43:13,501 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:13.147379090Z 2026-12-12 18:43:13,147 catalog INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:13.663225469Z 2026-12-12 18:43:13,663 order INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:13.681643660Z 2026-12-12 18:43:13,681 order INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:13.689236142Z 2026-12-12 18:43:13,689 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.444638606Z 2026-12-12 18:43:10,444 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:13.166932666Z 2026-12-12 18:43:13,166 catalog INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:10.446501833Z 2026-12-12 18:43:10,446 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.448359937Z 2026-12-12 18:43:10,448 frontend INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:13.529065652Z 2026-12-12 18:43:13,528 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:13.553672827Z 2026-12-12 18:43:13,553 order INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:13.574112253Z 2026-12-12 18:43:13,573 order INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:10.449881639Z 2026-12-12 18:43:10,449 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.468618391Z 2026-12-12 18:43:10,468 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.470707462Z 2026-12-12 18:43:10,470 frontend INFO GET /search/distributed systems -> 200
+order2-1    | 2026-12-12T18:43:13.578094646Z 2026-12-12 18:43:13,577 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.472451880Z 2026-12-12 18:43:10,472 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.474014300Z 2026-12-12 18:43:10,473 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:13.178275205Z 2026-12-12 18:43:13,178 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:13.192515728Z 2026-12-12 18:43:13,192 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.475722192Z 2026-12-12 18:43:10,475 frontend INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:13.587507750Z 2026-12-12 18:43:13,587 order INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:10.477482792Z 2026-12-12 18:43:10,477 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.479159394Z 2026-12-12 18:43:10,479 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.481116638Z 2026-12-12 18:43:10,480 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:13.197704051Z 2026-12-12 18:43:13,197 catalog INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.482906972Z 2026-12-12 18:43:10,482 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:13.215426738Z 2026-12-12 18:43:13,215 catalog INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:13.611879570Z 2026-12-12 18:43:13,611 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:13.699982517Z 2026-12-12 18:43:13,699 order INFO POST /purchase/2 -> 201
+order1-1    | 2026-12-12T18:43:13.710981468Z 2026-12-12 18:43:13,710 order INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:13.740287366Z 2026-12-12 18:43:13,740 order INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:13.238460142Z 2026-12-12 18:43:13,238 catalog INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:10.484860615Z 2026-12-12 18:43:10,484 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:13.259037258Z 2026-12-12 18:43:13,258 catalog INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:10.499973956Z 2026-12-12 18:43:10,499 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:13.270835684Z 2026-12-12 18:43:13,270 catalog INFO GET /internal/replication/state -> 200
+order1-1    | 2026-12-12T18:43:13.765005058Z 2026-12-12 18:43:13,764 order INFO POST /internal/replication/commit -> 200
+order1-1    | 2026-12-12T18:43:13.788451221Z 2026-12-12 18:43:13,788 order INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:13.797534862Z 2026-12-12 18:43:13,797 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:13.643346493Z 2026-12-12 18:43:13,643 order INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:13.377020510Z 2026-12-12 18:43:13,376 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:13.667846340Z 2026-12-12 18:43:13,667 order INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:13.686208935Z 2026-12-12 18:43:13,686 order INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:10.501877011Z 2026-12-12 18:43:10,501 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:13.398790508Z 2026-12-12 18:43:13,398 catalog INFO POST /internal/replication/prepare -> 200
+frontend-1  | 2026-12-12T18:43:10.516037411Z 2026-12-12 18:43:10,515 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:13.423824575Z 2026-12-12 18:43:13,423 catalog INFO POST /internal/replication/commit -> 200
+catalog2-1  | 2026-12-12T18:43:13.445153083Z 2026-12-12 18:43:13,445 catalog INFO POST /internal/replication/finalize -> 200
+order1-1    | 2026-12-12T18:43:13.962303724Z 2026-12-12 18:43:13,962 order INFO GET /health -> 200
+order1-1    | 2026-12-12T18:43:14.188535944Z 2026-12-12 18:43:14,188 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.546887254Z 2026-12-12 18:43:10,546 frontend INFO GET /search/distributed systems -> 200
+order2-1    | 2026-12-12T18:43:13.690503785Z 2026-12-12 18:43:13,690 order INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.562266511Z 2026-12-12 18:43:10,562 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:13.458357016Z 2026-12-12 18:43:13,458 catalog INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.564484186Z 2026-12-12 18:43:10,564 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.577372555Z 2026-12-12 18:43:10,577 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.579395523Z 2026-12-12 18:43:10,579 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:13.473728559Z 2026-12-12 18:43:13,473 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:13.499506155Z 2026-12-12 18:43:13,499 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:13.518277767Z 2026-12-12 18:43:13,518 catalog INFO POST /internal/replication/prepare -> 200
+catalog2-1  | 2026-12-12T18:43:13.543242966Z 2026-12-12 18:43:13,542 catalog INFO POST /internal/replication/commit -> 200
+frontend-1  | 2026-12-12T18:43:10.581118068Z 2026-12-12 18:43:10,580 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.582917207Z 2026-12-12 18:43:10,582 frontend INFO GET /search/distributed systems -> 200
+order1-1    | 2026-12-12T18:43:14.195130979Z 2026-12-12 18:43:14,194 order INFO GET /orders -> 200
+catalog2-1  | 2026-12-12T18:43:13.562754748Z 2026-12-12 18:43:13,562 catalog INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:13.575757297Z 2026-12-12 18:43:13,575 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:13.712375442Z 2026-12-12 18:43:13,712 order INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:13.746080399Z 2026-12-12 18:43:13,745 order INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:13.770691484Z 2026-12-12 18:43:13,770 order INFO POST /internal/replication/commit -> 200
+catalog2-1  | 2026-12-12T18:43:13.609267410Z 2026-12-12 18:43:13,609 catalog INFO GET /internal/replication/state -> 200
+order2-1    | 2026-12-12T18:43:13.794107865Z 2026-12-12 18:43:13,793 order INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:13.630865036Z 2026-12-12 18:43:13,630 catalog INFO POST /internal/replication/prepare -> 200
+frontend-1  | 2026-12-12T18:43:10.584722359Z 2026-12-12 18:43:10,584 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.609295142Z 2026-12-12 18:43:10,609 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:13.657910068Z 2026-12-12 18:43:13,657 catalog INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:13.798951720Z 2026-12-12 18:43:13,798 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:13.676389852Z 2026-12-12 18:43:13,676 catalog INFO POST /internal/replication/finalize -> 200
+catalog2-1  | 2026-12-12T18:43:13.687986509Z 2026-12-12 18:43:13,687 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:13.703979504Z 2026-12-12 18:43:13,703 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.624528336Z 2026-12-12 18:43:10,624 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.626684702Z 2026-12-12 18:43:10,626 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.639822964Z 2026-12-12 18:43:10,639 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:13.709404803Z 2026-12-12 18:43:13,709 catalog INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:13.733274695Z 2026-12-12 18:43:13,733 catalog INFO POST /internal/replication/prepare -> 200
+order2-1    | 2026-12-12T18:43:13.809106808Z 2026-12-12 18:43:13,808 order INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:10.655755621Z 2026-12-12 18:43:10,655 frontend INFO GET /search/distributed systems -> 200
+order2-1    | 2026-12-12T18:43:14.190813900Z 2026-12-12 18:43:14,190 order INFO GET /internal/replication/state -> 200
+catalog2-1  | 2026-12-12T18:43:13.759357124Z 2026-12-12 18:43:13,759 catalog INFO POST /internal/replication/commit -> 200
+order2-1    | 2026-12-12T18:43:14.197225369Z 2026-12-12 18:43:14,197 order INFO GET /orders -> 200
+catalog2-1  | 2026-12-12T18:43:13.782210413Z 2026-12-12 18:43:13,781 catalog INFO POST /internal/replication/finalize -> 200
+frontend-1  | 2026-12-12T18:43:10.671008360Z 2026-12-12 18:43:10,670 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:13.796024382Z 2026-12-12 18:43:13,795 catalog INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.687008351Z 2026-12-12 18:43:10,686 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:13.819419674Z 2026-12-12 18:43:13,819 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:13.859804816Z 2026-12-12 18:43:13,859 catalog INFO GET /info/2 -> 200
+order2-1    | 2026-12-12T18:43:14.431200058Z 2026-12-12 18:43:14,430 order INFO GET /health -> 200
+catalog2-1  | 2026-12-12T18:43:13.912152118Z 2026-12-12 18:43:13,911 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:13.952233599Z 2026-12-12 18:43:13,952 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:13.981425320Z 2026-12-12 18:43:13,981 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.689546155Z 2026-12-12 18:43:10,689 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.691573564Z 2026-12-12 18:43:10,691 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.718162491Z 2026-12-12 18:43:10,717 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.733878604Z 2026-12-12 18:43:10,733 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.736405822Z 2026-12-12 18:43:10,736 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.738498723Z 2026-12-12 18:43:10,738 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:13.994188997Z 2026-12-12 18:43:13,993 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.740313080Z 2026-12-12 18:43:10,740 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.764973920Z 2026-12-12 18:43:10,764 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:14.062409075Z 2026-12-12 18:43:14,062 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:14.093287152Z 2026-12-12 18:43:14,093 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:14.132376986Z 2026-12-12 18:43:14,132 catalog INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:14.145502278Z 2026-12-12 18:43:14,145 catalog INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.780518855Z 2026-12-12 18:43:10,780 frontend INFO GET /info/2 -> 200
+catalog2-1  | 2026-12-12T18:43:14.186097504Z 2026-12-12 18:43:14,185 catalog INFO GET /internal/replication/state -> 200
+frontend-1  | 2026-12-12T18:43:10.782805287Z 2026-12-12 18:43:10,782 frontend INFO GET /search/distributed systems -> 200
+catalog2-1  | 2026-12-12T18:43:14.286109899Z 2026-12-12 18:43:14,285 catalog INFO GET /health -> 200
+frontend-1  | 2026-12-12T18:43:10.795740644Z 2026-12-12 18:43:10,795 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.797891883Z 2026-12-12 18:43:10,797 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.811641858Z 2026-12-12 18:43:10,811 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.813750786Z 2026-12-12 18:43:10,813 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.827009528Z 2026-12-12 18:43:10,826 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.828858166Z 2026-12-12 18:43:10,828 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.842611055Z 2026-12-12 18:43:10,842 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.844879249Z 2026-12-12 18:43:10,844 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.846767957Z 2026-12-12 18:43:10,846 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.848697334Z 2026-12-12 18:43:10,848 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.850548855Z 2026-12-12 18:43:10,850 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.873837066Z 2026-12-12 18:43:10,873 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.889681482Z 2026-12-12 18:43:10,889 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.892490400Z 2026-12-12 18:43:10,892 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.894351679Z 2026-12-12 18:43:10,894 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.896190480Z 2026-12-12 18:43:10,896 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.897727678Z 2026-12-12 18:43:10,897 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.921142471Z 2026-12-12 18:43:10,920 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.923196817Z 2026-12-12 18:43:10,923 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.924892199Z 2026-12-12 18:43:10,924 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.926401678Z 2026-12-12 18:43:10,926 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.951845334Z 2026-12-12 18:43:10,951 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.967652364Z 2026-12-12 18:43:10,967 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.978059287Z 2026-12-12 18:43:10,977 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.979849534Z 2026-12-12 18:43:10,979 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:10.981535759Z 2026-12-12 18:43:10,981 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:10.999537883Z 2026-12-12 18:43:10,999 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.015314380Z 2026-12-12 18:43:11,015 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.031092920Z 2026-12-12 18:43:11,030 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.046545637Z 2026-12-12 18:43:11,046 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.048616847Z 2026-12-12 18:43:11,048 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.062295853Z 2026-12-12 18:43:11,062 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.077985287Z 2026-12-12 18:43:11,077 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.093661799Z 2026-12-12 18:43:11,093 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.109541776Z 2026-12-12 18:43:11,109 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.125662972Z 2026-12-12 18:43:11,125 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.127745349Z 2026-12-12 18:43:11,127 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.129675007Z 2026-12-12 18:43:11,129 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.131363151Z 2026-12-12 18:43:11,131 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.132948086Z 2026-12-12 18:43:11,132 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.156973652Z 2026-12-12 18:43:11,156 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.172879468Z 2026-12-12 18:43:11,172 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.174873532Z 2026-12-12 18:43:11,174 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.188884483Z 2026-12-12 18:43:11,188 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.204653057Z 2026-12-12 18:43:11,204 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.207065988Z 2026-12-12 18:43:11,206 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.208982027Z 2026-12-12 18:43:11,208 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.210887535Z 2026-12-12 18:43:11,210 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.212709697Z 2026-12-12 18:43:11,212 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.236309968Z 2026-12-12 18:43:11,236 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.252193808Z 2026-12-12 18:43:11,252 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.267834918Z 2026-12-12 18:43:11,267 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.284626041Z 2026-12-12 18:43:11,284 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.300485465Z 2026-12-12 18:43:11,300 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.315176637Z 2026-12-12 18:43:11,314 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.317205829Z 2026-12-12 18:43:11,317 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.318773182Z 2026-12-12 18:43:11,318 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.320331219Z 2026-12-12 18:43:11,320 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.321869065Z 2026-12-12 18:43:11,321 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.348093450Z 2026-12-12 18:43:11,347 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.362028855Z 2026-12-12 18:43:11,361 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.377793559Z 2026-12-12 18:43:11,377 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.393573042Z 2026-12-12 18:43:11,393 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.408573309Z 2026-12-12 18:43:11,408 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.425037271Z 2026-12-12 18:43:11,424 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.439335068Z 2026-12-12 18:43:11,439 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.454578782Z 2026-12-12 18:43:11,454 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.456580276Z 2026-12-12 18:43:11,456 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.458254804Z 2026-12-12 18:43:11,458 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.460001378Z 2026-12-12 18:43:11,459 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.461510391Z 2026-12-12 18:43:11,461 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.463147749Z 2026-12-12 18:43:11,463 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.464770301Z 2026-12-12 18:43:11,464 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.466358979Z 2026-12-12 18:43:11,466 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.486415628Z 2026-12-12 18:43:11,486 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.502085543Z 2026-12-12 18:43:11,501 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.504306517Z 2026-12-12 18:43:11,504 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.506240211Z 2026-12-12 18:43:11,506 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.507949594Z 2026-12-12 18:43:11,507 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.509825849Z 2026-12-12 18:43:11,509 frontend INFO GET /search/distributed systems -> 200
+frontend-1  | 2026-12-12T18:43:11.541672900Z 2026-12-12 18:43:11,541 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:11.558327463Z 2026-12-12 18:43:11,558 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:11.643063554Z 2026-12-12 18:43:11,642 frontend INFO GET /ready -> 200
+frontend-1  | 2026-12-12T18:43:11.670209532Z 2026-12-12 18:43:11,669 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:11.675339775Z 2026-12-12 18:43:11,675 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:11.694040592Z 2026-12-12 18:43:11,693 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.717267747Z 2026-12-12 18:43:11,717 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:11.723345506Z 2026-12-12 18:43:11,723 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:11.815854416Z 2026-12-12 18:43:11,815 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:11.822322971Z 2026-12-12 18:43:11,822 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:11.826579356Z 2026-12-12 18:43:11,826 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.836841050Z 2026-12-12 18:43:11,836 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:11.842285185Z 2026-12-12 18:43:11,842 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:11.925739479Z 2026-12-12 18:43:11,925 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:11.931067446Z 2026-12-12 18:43:11,930 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:11.935210115Z 2026-12-12 18:43:11,935 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:11.965132536Z 2026-12-12 18:43:11,964 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:11.974183025Z 2026-12-12 18:43:11,973 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.052273874Z 2026-12-12 18:43:12,052 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:12.057232992Z 2026-12-12 18:43:12,057 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:12.060843118Z 2026-12-12 18:43:12,060 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:12.070061131Z 2026-12-12 18:43:12,069 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.074679164Z 2026-12-12 18:43:12,074 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.167801058Z 2026-12-12 18:43:12,167 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:12.172781578Z 2026-12-12 18:43:12,172 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:12.176757673Z 2026-12-12 18:43:12,176 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:12.187122792Z 2026-12-12 18:43:12,186 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.192598240Z 2026-12-12 18:43:12,192 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.272479448Z 2026-12-12 18:43:12,272 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:12.278377803Z 2026-12-12 18:43:12,278 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:12.282161807Z 2026-12-12 18:43:12,282 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:12.291866886Z 2026-12-12 18:43:12,291 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.297268372Z 2026-12-12 18:43:12,297 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.373520991Z 2026-12-12 18:43:12,373 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:12.378382981Z 2026-12-12 18:43:12,378 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:12.382228359Z 2026-12-12 18:43:12,382 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:12.392113815Z 2026-12-12 18:43:12,391 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.397419528Z 2026-12-12 18:43:12,397 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.468623293Z 2026-12-12 18:43:12,468 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:12.473019643Z 2026-12-12 18:43:12,472 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:12.476523459Z 2026-12-12 18:43:12,476 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:12.485070312Z 2026-12-12 18:43:12,484 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.491375355Z 2026-12-12 18:43:12,491 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.559279208Z 2026-12-12 18:43:12,559 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:12.563637445Z 2026-12-12 18:43:12,563 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:12.567127481Z 2026-12-12 18:43:12,567 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:12.575340320Z 2026-12-12 18:43:12,575 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.580115180Z 2026-12-12 18:43:12,579 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.647724939Z 2026-12-12 18:43:12,647 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:12.651884477Z 2026-12-12 18:43:12,651 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:12.655379214Z 2026-12-12 18:43:12,655 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:12.687111893Z 2026-12-12 18:43:12,686 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.693150084Z 2026-12-12 18:43:12,692 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.762093493Z 2026-12-12 18:43:12,761 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:12.766550751Z 2026-12-12 18:43:12,766 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:12.770153480Z 2026-12-12 18:43:12,770 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:12.778999176Z 2026-12-12 18:43:12,778 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.783452976Z 2026-12-12 18:43:12,783 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.860489933Z 2026-12-12 18:43:12,860 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:12.865507420Z 2026-12-12 18:43:12,865 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:12.869069741Z 2026-12-12 18:43:12,868 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:12.877881459Z 2026-12-12 18:43:12,877 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.884667875Z 2026-12-12 18:43:12,884 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.953336168Z 2026-12-12 18:43:12,953 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:12.957782000Z 2026-12-12 18:43:12,957 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:12.961440849Z 2026-12-12 18:43:12,961 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:12.984097595Z 2026-12-12 18:43:12,983 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:12.989893416Z 2026-12-12 18:43:12,989 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.057631588Z 2026-12-12 18:43:13,057 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.063185246Z 2026-12-12 18:43:13,063 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:13.088713916Z 2026-12-12 18:43:13,088 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.110506904Z 2026-12-12 18:43:13,110 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.115397486Z 2026-12-12 18:43:13,115 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.185108846Z 2026-12-12 18:43:13,184 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.189376321Z 2026-12-12 18:43:13,189 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:13.192886498Z 2026-12-12 18:43:13,192 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.201537168Z 2026-12-12 18:43:13,201 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.206132766Z 2026-12-12 18:43:13,206 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.317195602Z 2026-12-12 18:43:13,316 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.325102179Z 2026-12-12 18:43:13,324 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:13.343366302Z 2026-12-12 18:43:13,342 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.382018607Z 2026-12-12 18:43:13,381 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.389054656Z 2026-12-12 18:43:13,388 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.465599768Z 2026-12-12 18:43:13,465 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.470486206Z 2026-12-12 18:43:13,470 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:13.474150274Z 2026-12-12 18:43:13,474 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.503408608Z 2026-12-12 18:43:13,503 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.508182723Z 2026-12-12 18:43:13,508 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.582847017Z 2026-12-12 18:43:13,582 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.587896483Z 2026-12-12 18:43:13,587 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:13.591881704Z 2026-12-12 18:43:13,591 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.613104802Z 2026-12-12 18:43:13,612 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.619062596Z 2026-12-12 18:43:13,618 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.695587704Z 2026-12-12 18:43:13,695 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.700506628Z 2026-12-12 18:43:13,700 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:13.704309564Z 2026-12-12 18:43:13,704 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.713689577Z 2026-12-12 18:43:13,713 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.719596464Z 2026-12-12 18:43:13,719 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.804400145Z 2026-12-12 18:43:13,804 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.809534338Z 2026-12-12 18:43:13,809 frontend INFO POST /purchase/2 -> 201
+frontend-1  | 2026-12-12T18:43:13.813500544Z 2026-12-12 18:43:13,813 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.815374079Z 2026-12-12 18:43:13,815 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.816794034Z 2026-12-12 18:43:13,816 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.819716338Z 2026-12-12 18:43:13,819 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.822325048Z 2026-12-12 18:43:13,822 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.824153354Z 2026-12-12 18:43:13,824 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.842722490Z 2026-12-12 18:43:13,842 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.844490773Z 2026-12-12 18:43:13,844 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.856573116Z 2026-12-12 18:43:13,856 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.860272044Z 2026-12-12 18:43:13,860 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.863012973Z 2026-12-12 18:43:13,862 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.887401211Z 2026-12-12 18:43:13,887 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.904431436Z 2026-12-12 18:43:13,904 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.906813375Z 2026-12-12 18:43:13,906 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.908957468Z 2026-12-12 18:43:13,908 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.912610686Z 2026-12-12 18:43:13,912 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.914480273Z 2026-12-12 18:43:13,914 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.916050876Z 2026-12-12 18:43:13,915 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.919428816Z 2026-12-12 18:43:13,919 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.933393351Z 2026-12-12 18:43:13,933 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.949095002Z 2026-12-12 18:43:13,948 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.952675377Z 2026-12-12 18:43:13,952 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.954365149Z 2026-12-12 18:43:13,954 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.955912984Z 2026-12-12 18:43:13,955 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.958900128Z 2026-12-12 18:43:13,958 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.960668410Z 2026-12-12 18:43:13,960 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.962283153Z 2026-12-12 18:43:13,962 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.981782314Z 2026-12-12 18:43:13,981 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.983896868Z 2026-12-12 18:43:13,983 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.985553126Z 2026-12-12 18:43:13,985 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.988617663Z 2026-12-12 18:43:13,988 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.990228088Z 2026-12-12 18:43:13,990 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:13.991719466Z 2026-12-12 18:43:13,991 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:13.994559371Z 2026-12-12 18:43:13,994 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:13.996443783Z 2026-12-12 18:43:13,996 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:14.011506220Z 2026-12-12 18:43:14,011 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:14.028772950Z 2026-12-12 18:43:14,028 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:14.043066059Z 2026-12-12 18:43:14,042 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:14.059013905Z 2026-12-12 18:43:14,058 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:14.062892533Z 2026-12-12 18:43:14,062 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:14.064620381Z 2026-12-12 18:43:14,064 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:14.066234202Z 2026-12-12 18:43:14,066 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:14.069338446Z 2026-12-12 18:43:14,069 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:14.071065900Z 2026-12-12 18:43:14,070 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:14.090166789Z 2026-12-12 18:43:14,089 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:14.093703789Z 2026-12-12 18:43:14,093 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:14.120652589Z 2026-12-12 18:43:14,120 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:14.122760747Z 2026-12-12 18:43:14,122 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:14.126070193Z 2026-12-12 18:43:14,125 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:14.127996047Z 2026-12-12 18:43:14,127 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:14.129655648Z 2026-12-12 18:43:14,129 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:14.132750772Z 2026-12-12 18:43:14,132 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:14.134492486Z 2026-12-12 18:43:14,134 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:14.136515929Z 2026-12-12 18:43:14,136 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:14.139624930Z 2026-12-12 18:43:14,139 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:14.141347080Z 2026-12-12 18:43:14,141 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:14.142954600Z 2026-12-12 18:43:14,142 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:14.145941179Z 2026-12-12 18:43:14,145 frontend INFO GET /info/2 -> 200
+frontend-1  | 2026-12-12T18:43:14.147652304Z 2026-12-12 18:43:14,147 frontend INFO POST /internal/cache/begin -> 200
+frontend-1  | 2026-12-12T18:43:14.149233886Z 2026-12-12 18:43:14,149 frontend INFO POST /internal/cache/end -> 200
+frontend-1  | 2026-12-12T18:43:14.152290863Z 2026-12-12 18:43:14,152 frontend INFO GET /info/2 -> 200

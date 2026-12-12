@@ -1,0 +1,79 @@
+{
+  "info": {
+    "attempts": 100,
+    "successful": 100,
+    "mean_success_ms": 8.870691999909468,
+    "statuses": {
+      "200": 100
+    },
+    "cache": {
+      "BYPASS": 100
+    }
+  },
+  "search": {
+    "attempts": 100,
+    "successful": 100,
+    "mean_success_ms": 9.945998000093823,
+    "statuses": {
+      "200": 100
+    },
+    "cache": {
+      "BYPASS": 100
+    }
+  },
+  "purchase": {
+    "attempts": 20,
+    "successful": 20,
+    "mean_success_ms": 125.8922299997721,
+    "statuses": {
+      "201": 20
+    },
+    "cache": {
+      "": 20
+    }
+  },
+  "first-info-after-purchase": {
+    "attempts": 20,
+    "successful": 20,
+    "mean_success_ms": 9.876155000074505,
+    "statuses": {
+      "200": 20
+    },
+    "cache": {
+      "BYPASS": 20
+    }
+  },
+  "begin-invalidation": {
+    "attempts": 20,
+    "successful": 20,
+    "mean_success_ms": 8.79117500016946,
+    "statuses": {
+      "200": 20
+    },
+    "cache": {
+      "": 20
+    }
+  },
+  "end-noop-write": {
+    "attempts": 20,
+    "successful": 20,
+    "mean_success_ms": 9.04478000011295,
+    "statuses": {
+      "200": 20
+    },
+    "cache": {
+      "": 20
+    }
+  },
+  "first-info-after-invalidation": {
+    "attempts": 20,
+    "successful": 20,
+    "mean_success_ms": 10.294069999781641,
+    "statuses": {
+      "200": 20
+    },
+    "cache": {
+      "BYPASS": 20
+    }
+  }
+}

@@ -3,13 +3,16 @@
 Three small Flask microservices: a stateless front end, a persistent catalog,
 and a persistent order service. They communicate through JSON REST APIs.
 
-## Lab 2 work in progress
+## Lab 2 integration candidate
 
 Frontend cache and replica routing: [docs/lab2/FRONTEND.md](docs/lab2/FRONTEND.md).
 Team responsibilities and the backend integration contract:
 [docs/lab2/TEAM_HANDOFF.md](docs/lab2/TEAM_HANDOFF.md).
-The commands below remain the Lab 1 deployment. The Lab 2 cache defaults to off
-until the replicated backend implements server-push write coordination.
+MosabDawood's replicated backend, Docker configuration and recovery protocol:
+[docs/lab2/BACKEND.md](docs/lab2/BACKEND.md).
+Both feature branches are combined here. Use `compose.lab2.yaml` for the five
+services; the commands below remain the Lab 1 profile. Runtime/performance checks
+must be completed before calling this a finished Lab 2 submission.
 
 ## Run the required Docker deployment
 

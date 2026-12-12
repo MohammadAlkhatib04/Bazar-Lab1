@@ -3,9 +3,11 @@ import os
 from datetime import datetime, timezone
 from uuid import uuid4
 
-from flask import jsonify
+from flask import jsonify, request
 
 from services.common import connect, database_path, http_json, make_app, serve
+from services.replication import (ReplicaStore, attach_replication, internal_token,
+                                  operation_id, origin, replica_enabled)
 
 
 def create_app():
@@ -19,8 +21,22 @@ def create_app():
             title TEXT NOT NULL, price_cents INTEGER NOT NULL,
             created_at TEXT NOT NULL)""")
 
+    store = None
+    if replica_enabled():
+        token = internal_token()
+        leader = origin(os.environ["CATALOG_LEADER_URL"])
+        store = ReplicaStore(path, "order")
+        attach_replication(app, store, token, os.getenv("NODE_ID", "order"))
+
     @app.post("/purchase/<int:item_id>")
     def purchase(item_id):
+        if store is not None:
+            # Both order nodes forward to one durable coordinator. Stock AND
+            # both order logs participate in the same replicated sale decision.
+            oid = operation_id(request.headers.get("Idempotency-Key", str(uuid4())))
+            data, status = http_json(leader, f"/internal/cluster/purchase/{item_id}", "POST",
+                                     {"operation_id": oid}, headers={"Authorization": "Bearer " + token})
+            return jsonify(data), status
         book, status = http_json(catalog, f"/info/{item_id}")
         if status != 200:
             return jsonify(book), status
@@ -46,6 +62,9 @@ def create_app():
     @app.get("/orders")
     def orders():
         with connect(path) as db:
+            if store is not None:
+                db.execute("BEGIN")
+                store.readable(db)
             rows = db.execute("SELECT * FROM orders ORDER BY created_at, order_id").fetchall()
         return jsonify([{"order_id": r["order_id"], "item_id": r["item_id"],
                          "title": r["title"], "price": r["price_cents"] / 100,

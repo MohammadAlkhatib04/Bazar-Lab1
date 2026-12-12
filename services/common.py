@@ -58,11 +58,11 @@ def database_path(service):
     return str(path)
 
 
-def http_json(base, path, method="GET", body=None):
+def http_json(base, path, method="GET", body=None, headers=None):
     """Return upstream JSON and status. Do not retry a possibly committed sale."""
     data = None if body is None else json.dumps(body).encode("utf-8")
     req = Request(base.rstrip("/") + path, data=data, method=method,
-                  headers={"Content-Type": "application/json"})
+                  headers={"Content-Type": "application/json", **(headers or {})})
     try:
         with urlopen(req, timeout=15) as response:
             return json.load(response), response.status

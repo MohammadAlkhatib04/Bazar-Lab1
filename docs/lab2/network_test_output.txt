@@ -1,0 +1,70 @@
+test_backend_unavailable (test_integration.StoreTests.test_backend_unavailable) ... FAIL
+test_concurrent_buyers_cannot_oversell (test_integration.StoreTests.test_concurrent_buyers_cannot_oversell) ... FAIL
+test_persistence_after_service_restart (test_integration.StoreTests.test_persistence_after_service_restart) ... FAIL
+test_queries_purchase_and_order_log (test_integration.StoreTests.test_queries_purchase_and_order_log) ... FAIL
+test_updates_validation_and_restock (test_integration.StoreTests.test_updates_validation_and_restock) ... FAIL
+
+======================================================================
+FAIL: test_backend_unavailable (test_integration.StoreTests.test_backend_unavailable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 45, in setUp
+    self.start(service)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 77, in start
+    self.fail(f"{service} did not become healthy")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: catalog did not become healthy
+
+======================================================================
+FAIL: test_concurrent_buyers_cannot_oversell (test_integration.StoreTests.test_concurrent_buyers_cannot_oversell)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 45, in setUp
+    self.start(service)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 77, in start
+    self.fail(f"{service} did not become healthy")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: catalog did not become healthy
+
+======================================================================
+FAIL: test_persistence_after_service_restart (test_integration.StoreTests.test_persistence_after_service_restart)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 45, in setUp
+    self.start(service)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 77, in start
+    self.fail(f"{service} did not become healthy")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: catalog did not become healthy
+
+======================================================================
+FAIL: test_queries_purchase_and_order_log (test_integration.StoreTests.test_queries_purchase_and_order_log)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 45, in setUp
+    self.start(service)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 77, in start
+    self.fail(f"{service} did not become healthy")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: catalog did not become healthy
+
+======================================================================
+FAIL: test_updates_validation_and_restock (test_integration.StoreTests.test_updates_validation_and_restock)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 45, in setUp
+    self.start(service)
+    ~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\mokha\Documents\Codex\2026-11-15\new-chat\bazar-lab\tests\test_integration.py", line 77, in start
+    self.fail(f"{service} did not become healthy")
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: catalog did not become healthy
+
+----------------------------------------------------------------------
+Ran 5 tests in 100.022s
+
+FAILED (failures=5)

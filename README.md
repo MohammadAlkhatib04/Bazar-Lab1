@@ -3,6 +3,14 @@
 Three small Flask microservices: a stateless front end, a persistent catalog,
 and a persistent order service. They communicate through JSON REST APIs.
 
+## Lab 2 work in progress
+
+Frontend cache and replica routing: [docs/lab2/FRONTEND.md](docs/lab2/FRONTEND.md).
+Team responsibilities and the backend integration contract:
+[docs/lab2/TEAM_HANDOFF.md](docs/lab2/TEAM_HANDOFF.md).
+The commands below remain the Lab 1 deployment. The Lab 2 cache defaults to off
+until the replicated backend implements server-push write coordination.
+
 ## Run the required Docker deployment
 
 Install and start Docker Desktop using its Linux/WSL 2 backend. From this folder:

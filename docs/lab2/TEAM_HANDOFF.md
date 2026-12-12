@@ -71,6 +71,8 @@ reads admitted after end must see the replicated new value.
   and existing response schemas. Frontend additionally proxies update for restocks.
 - A sale must use the SAME write barrier for its stock update; do not nest begin
   callbacks with different IDs across order and catalog. Let catalog own its write.
+  Record the title/price returned by the atomic decrement, not an earlier GET:
+  a concurrent price change must not result in charging the wrong snapshot price.
 - Preserve HTTP status codes. Frontend does not retry mutations because a lost
   response may mean the sale already committed. Backend must define deduplication
   and crash recovery for sale + order-log consistency; Lab 1 does not provide it.

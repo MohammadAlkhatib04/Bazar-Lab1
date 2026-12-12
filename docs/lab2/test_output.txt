@@ -1,0 +1,27 @@
+test_concurrent_purchases_and_restock (test_services.ServiceTests.test_concurrent_purchases_and_restock) ... ok
+test_dependency_error_forwarding (test_services.ServiceTests.test_dependency_error_forwarding) ... ok
+test_persistence_on_app_recreation (test_services.ServiceTests.test_persistence_on_app_recreation) ... ok
+test_search_info_purchase (test_services.ServiceTests.test_search_info_purchase) ... ok
+test_validation_and_unknown_items (test_services.ServiceTests.test_validation_and_unknown_items) ... ok
+test_parallel_round_robin_is_balanced (test_lab2_frontend.CacheAndRoutingTests.test_parallel_round_robin_is_balanced) ... ok
+test_ttl_lru_and_value_isolation (test_lab2_frontend.CacheAndRoutingTests.test_ttl_lru_and_value_isolation) ... ok
+test_ungranted_writer_cannot_release_while_reads_active (test_lab2_frontend.CacheAndRoutingTests.test_ungranted_writer_cannot_release_while_reads_active) ... ok
+test_authentication_and_callback_validation (test_lab2_frontend.FrontendTests.test_authentication_and_callback_validation) ... ok
+test_backend_push_invalidates_info_and_search_before_mutation (test_lab2_frontend.FrontendTests.test_backend_push_invalidates_info_and_search_before_mutation) ... ok
+test_disabled_cache_still_obeys_barrier (test_lab2_frontend.FrontendTests.test_disabled_cache_still_obeys_barrier) ... ok
+test_errors_are_not_cached_and_mutations_are_not_retried (test_lab2_frontend.FrontendTests.test_errors_are_not_cached_and_mutations_are_not_retried) ... ok
+test_failed_write_stays_closed_and_callbacks_are_idempotent (test_lab2_frontend.FrontendTests.test_failed_write_stays_closed_and_callbacks_are_idempotent) ... ok
+test_inflight_old_response_cannot_refill_after_granted_write (test_lab2_frontend.FrontendTests.test_inflight_old_response_cannot_refill_after_granted_write) ... ok
+test_info_and_search_hits_and_independent_replica_pools (test_lab2_frontend.FrontendTests.test_info_and_search_hits_and_independent_replica_pools) ... ok
+test_restock_body_forwarding (test_lab2_frontend.FrontendTests.test_restock_body_forwarding) ... ok
+test_sale_and_restock_follow_backend_callback_contract (test_lab2_frontend.FrontendTests.test_sale_and_restock_follow_backend_callback_contract) ... ok
+test_startup_rejects_unsafe_configuration (test_lab2_frontend.FrontendTests.test_startup_rejects_unsafe_configuration) ... ok
+test_cli_rejects_stale_cache_after_purchase_and_keeps_evidence (test_lab2_benchmark.BenchmarkTests.test_cli_rejects_stale_cache_after_purchase_and_keeps_evidence) ... ok
+test_failed_samples_do_not_lower_successful_latency_mean (test_lab2_benchmark.BenchmarkTests.test_failed_samples_do_not_lower_successful_latency_mean) ... ok
+test_http_error_status_and_payload_are_retained (test_lab2_benchmark.BenchmarkTests.test_http_error_status_and_payload_are_retained) ... ok
+test_network_failure_is_counted_and_never_retried (test_lab2_benchmark.BenchmarkTests.test_network_failure_is_counted_and_never_retried) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.935s
+
+OK

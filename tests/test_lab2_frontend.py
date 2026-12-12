@@ -106,6 +106,34 @@ class FrontendTests(unittest.TestCase):
                              ("http://catalog1:5001", "/update/2", "POST", {"quantity_delta": 5}))
             self.assertEqual(self.call("/update/2", "POST", []).status_code, 400)
 
+    def test_sale_and_restock_follow_backend_callback_contract(self):
+        # Model the agreed backend callbacks, not an implementation of replication.
+        # The state becomes visible only after end; real backend tests remain Mosab's.
+        state = {"quantity": 5, "price": 20}
+
+        def backend(base, path, method="GET", body=None):
+            if method == "GET":
+                return dict(state), 200
+            op = "sale" if path.startswith("/purchase/") else "restock"
+            self.assertEqual(self.barrier("begin", op).status_code, 200)
+            self.assertEqual(self.call("/info/2").status_code, 503)
+            state["quantity"] += -1 if op == "sale" else body["quantity_delta"]
+            if body and "price" in body:
+                state["price"] = body["price"]
+            self.assertEqual(self.barrier("end", op).status_code, 200)
+            return dict(state), 201 if op == "sale" else 200
+
+        with patch("services.frontend.http_json", side_effect=backend):
+            self.call("/info/2")
+            self.assertEqual(self.call("/info/2").headers["X-Cache"], "HIT")
+            self.assertEqual(self.call("/purchase/2", "POST").status_code, 201)
+            after_sale = self.call("/info/2")
+            self.assertEqual((after_sale.headers["X-Cache"], after_sale.json["quantity"]), ("MISS", 4))
+            self.call("/update/2", "POST", {"quantity_delta": 3, "price": 42.75})
+            after_restock = self.call("/info/2")
+            self.assertEqual((after_restock.headers["X-Cache"], after_restock.json["quantity"],
+                              after_restock.json["price"]), ("MISS", 7, 42.75))
+
     def test_disabled_cache_still_obeys_barrier(self):
         with patch.dict(os.environ, {**ENV, "CACHE_ENABLED": "0"}):
             self.app = create_app()

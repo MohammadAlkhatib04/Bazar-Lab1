@@ -1,5 +1,8 @@
 # Backend observed validation — 2026-12-12
 
+This records backend-feature checks. The later combined HTTP/Docker evidence
+and measured performance are in INTEGRATION.md and SUBMISSION.md.
+
 `python tools/check_backend.py --output docs/lab2/backend_test_output.txt`
 
 **21 tests passed:** 5 legacy Flask/SQLite regressions, 14 four-replica

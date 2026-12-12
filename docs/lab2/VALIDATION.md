@@ -1,5 +1,8 @@
 # Observed validation — 2026-12-12
 
+Historical frontend-feature validation below. The later combined run passed
+47 tests and both Docker measurement modes; see INTEGRATION.md/SUBMISSION.md.
+
 ## Passing local checks
 
 `python tools/check_lab2.py --output docs/lab2/test_output.txt`

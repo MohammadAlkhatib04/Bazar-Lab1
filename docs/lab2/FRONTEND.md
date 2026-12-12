@@ -3,7 +3,8 @@
 The frontend half is implemented on `feature/lab2-frontend-cache`.
 The backend half is assigned to MosabDawood in [TEAM_HANDOFF.md](TEAM_HANDOFF.md).
 For the combined branch, see [INTEGRATION.md](INTEGRATION.md) for current checks.
-The full Lab 2 deployment and performance report still need runtime verification.
+The combined branch passed 47 checks and the two five-container measured runs.
+See SUBMISSION.md and performance_report.pdf for the current observed results.
 Lab 1's default deployment still uses a disabled cache and single backends.
 
 ## Implementation

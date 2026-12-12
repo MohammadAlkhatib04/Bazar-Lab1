@@ -1,0 +1,15 @@
+Lab 2 - Replication, Caching and Consistency
+Team: MohammadAlkhatib04 and MosabDawood
+
+Complete source code, documentation and measured output:
+https://github.com/MohammadAlkhatib04/Bazar-Lab1/tree/integration/lab2-validation
+
+Program design and run instructions (3 pages):
+https://github.com/MohammadAlkhatib04/Bazar-Lab1/blob/integration/lab2-validation/docs/lab2/design.pdf
+
+Measured performance table, plots and explanation:
+https://github.com/MohammadAlkhatib04/Bazar-Lab1/blob/integration/lab2-validation/docs/lab2/performance_report.pdf
+
+Evidence: 47 passing checks including real five-process HTTP tests; two five-container cache-on/off runs; 600 measured requests without failures. Raw CSV, replica checks, component logs and environment/image/source identifiers are in docs/lab2/results/run-20261212T184245Z-8dcaa7/.
+
+The demonstration uses five Linux containers on one Docker Desktop host, with four independent database volumes.

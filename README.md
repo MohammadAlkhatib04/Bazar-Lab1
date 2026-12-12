@@ -1,9 +1,10 @@
-# Bazar.com - Distributed and Operating Systems Lab 1
+# Bazar.com - Lab 2: Replication, Caching and Consistency
 
-Three small Flask microservices: a stateless front end, a persistent catalog,
-and a persistent order service. They communicate through JSON REST APIs.
+One cached frontend, two persistent catalog replicas and two persistent order
+replicas communicate through JSON REST APIs. The original Lab 1 profile remains
+available for compatibility.
 
-## Lab 2 integration candidate
+## Validated Lab 2 implementation
 
 Frontend cache and replica routing: [docs/lab2/FRONTEND.md](docs/lab2/FRONTEND.md).
 Team responsibilities and the backend integration contract:
@@ -11,10 +12,36 @@ Team responsibilities and the backend integration contract:
 MosabDawood's replicated backend, Docker configuration and recovery protocol:
 [docs/lab2/BACKEND.md](docs/lab2/BACKEND.md).
 Both feature branches are combined here. Use `compose.lab2.yaml` for the five
-services; the commands below remain the Lab 1 profile. All 47 checks including
-five-process HTTP passed; Docker/performance evidence is still pending. Current
+services. All 47 checks including five-process HTTP passed. Two five-container
+deployments completed the cache-on/off comparison with 600 measured requests and
+no failed samples. Both replicas in each pair were verified equal. Current
 combined evidence and remaining steps: [docs/lab2/INTEGRATION.md](docs/lab2/INTEGRATION.md).
-Run `measure_lab2.cmd` for the remaining container/measurement workflow.
+Submission files and the measured run: [docs/lab2/SUBMISSION.md](docs/lab2/SUBMISSION.md).
+The design is [3 pages](docs/lab2/design.pdf); [performance report](docs/lab2/performance_report.pdf)
+contains the real table, plots, interpretation and experiment limitations.
+
+### Run Lab 2
+
+```sh
+git switch integration/lab2-validation
+python tools/lab2_env.py
+docker compose --env-file .env.lab2 -f compose.lab2.yaml up --build -d --wait
+python tools/lab2_admin.py ready
+python client.py info 2
+python client.py purchase 2
+```
+
+Use Python with `requirements.txt` installed and Docker Desktop's Linux engine.
+Stop conflicting Lab 1 services first, or use `measure_lab2.cmd` to create fresh
+experiment deployments on port 5100. That workflow retains independent volumes,
+raw CSV, component logs and environment metadata and reopens the cache-on store.
+The recorded demonstration is five containers on ONE host, not separate physical
+machines. Read BACKEND.md for recovery and the controlled frontend restart rule.
+
+### Historical Lab 1 profile
+
+The remaining instructions, limits and old publication notes below describe Lab 1.
+Use the Lab 2 links and commands above for the current assignment.
 
 ## Run the required Docker deployment
 

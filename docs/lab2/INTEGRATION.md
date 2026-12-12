@@ -1,4 +1,4 @@
-# Integration candidate — 2026-12-12
+# Validated integration - 2026-12-12
 
 Branch `integration/lab2-validation` combines Mohammad's frontend branch and
 MosabDawood's backend branch. Main is unchanged. The backend feature remains
@@ -28,7 +28,7 @@ Python compilation and whitespace checks passed. Compose YAML config validation
 passed with a generated private token. No secret is committed or sent in the
 Docker build context. Four separate named volumes hold the four backend DBs.
 
-## HTTP confirmed; Docker measurements remain pending
+## HTTP and Docker measurements confirmed
 
 The real five-process suite was attempted in this execution environment and
 failed at startup readiness: frontend stayed initializing; the last HTTP error
@@ -42,20 +42,45 @@ Docker's Linux engine pipe was unavailable. `docker desktop start` then failed
 while accessing Docker Desktop's Windows registry entries (including an access
 denied result). Docker Desktop was subsequently opened and showed Engine running,
 but this execution environment was still denied access to its named pipe. No
-five-container deployment or performance measurement is claimed yet.
+five-container deployment could be executed from that restricted environment.
+The later normal-terminal measurement workflow completed successfully, superseding
+the Docker execution blocker as well.
 
 Run verify_lab2.cmd from this checkout in a normal user terminal. It writes to
 ignored tmp/final-integrated-check.txt and runs all 44 checks plus the three real
-five-process HTTP tests. For the remaining Docker evidence, run measure_lab2.cmd.
+five-process HTTP tests. To reproduce the Docker evidence, run measure_lab2.cmd.
 It uses two fresh independent five-container projects on ports beginning at 5100,
 performs the same preparation writes, verifies cache/replica consistency, and
 collects cache-on/off timings without deleting volumes or changing Lab 1.
 Raw output is saved in docs/lab2/results/run-...; the design/report generator
 uses only complete observed runs. See MEASUREMENTS.md for details. The 3-page
-design.pdf is generated and visually inspected; its measurement status remains
-explicitly pending. No performance_report.pdf exists until a measured run succeeds.
+design.pdf and 2-page performance_report.pdf are generated from the completed
+observed run and visually inspected. The measured source commit is
+`71b07dc6c6a66d7d98ebd73d16160302acaff0b6`.
 Three helper tests passed for divergence/failure refusal and honest speedup math;
 two publisher guard tests passed after removing trace variables to quiet Git output.
+
+Recorded run: `results/run-20261212T184245Z-8dcaa7/`. Both modes had five healthy
+containers and independent fresh volumes. All 600 measured requests succeeded.
+Before timing, each mode had stock 100, one order and revision 3. After 20 buys,
+all four stores had revision 23 with pairwise matching data digests; stock was
+80 and both order logs had 21 receipts. Warm info/search were HIT with cache on,
+and BYPASS with cache off; all subsequent post-write/invalidation reads were MISS
+with cache on. CSV means were recomputed and matched the retained summaries.
+
+| Phase | Cache on (ms) | Cache off (ms) |
+| --- | --- | --- |
+| Info | 7.682 | 8.871 |
+| Search | 7.662 | 9.946 |
+| Purchase | 108.988 | 125.892 |
+| First info after purchase | 6.098 | 9.876 |
+| Begin invalidation | 4.296 | 8.791 |
+| End no-op write | 6.213 | 9.045 |
+| First info after invalidation | 6.280 | 10.294 |
+
+These are observed single-run latencies. Do not interpret the purchase or no-op
+callback difference as a causal benefit from cached writes; both modes execute
+the same write protocol. See the performance report for sampling limitations.
 
 ## Supported consistency and recovery
 
@@ -76,7 +101,11 @@ The account's noreply address was observed directly in GitHub email settings.
 The Mosab publisher additionally verifies the authenticated GitHub /user response
 and push permission and uses that exact verified credential for Git HTTP calls.
 It refuses the Mohammad account, wrong authors, unexpected remotes or divergence.
-Publication is confirmed only after it reports SUCCESS for both remote branches.
+The initial publisher verified both branches at d60f974 (backend) and eedd783
+(integration). After any subsequent local changes, publish_mosab.cmd must again
+verify the current authenticated account and remote hash. Its SUCCESS output
+is the confirmation of remote synchronization; local commits alone are not.
 
-No merge into main has been performed. Review both halves and require actual
-HTTP/Docker/benchmark evidence before accepting the integration candidate.
+No merge into main has been performed. Submit the explicit integration branch
+URL together with the current docs. See SUBMISSION.md for the checklist and
+the one-host topology/access limitations.

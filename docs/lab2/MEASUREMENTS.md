@@ -1,7 +1,10 @@
 # Reproducible Docker experiment
 
 The successful normal-terminal run completed **47 tests in 8.827s**, including
-real five-process HTTP checks. Docker measurement is the remaining runtime step.
+real five-process HTTP checks. Docker measurement subsequently completed as
+`results/run-20261212T184245Z-8dcaa7/`, with 600 successful measured requests.
+design.pdf and performance_report.pdf contain the current observed evidence.
+The instructions below reproduce the workflow.
 
 Run `measure_lab2.cmd` from the integration checkout while Docker Desktop's Linux
 engine is running. The wrapper builds the shared image once and uses unique

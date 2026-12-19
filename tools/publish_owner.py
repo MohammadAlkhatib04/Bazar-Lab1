@@ -24,7 +24,15 @@ BRANCHES = {"feature/lab2-backend-replication": "origin/main",
 
 def find_git():
     choices = [shutil.which("git"), r"C:\Program Files\Git\cmd\git.exe",
-               r"C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1210-742-0_26.1210.742.0_x64__3k8sg7r9htsxt\dependencies\native\git\cmd\git.exe"]
+               r"C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1216-1161-0_26.1216.1161.0_x64__3k8sg7r9htsxt\dependencies\native\git\cmd\git.exe"]
+    # Normal PowerShell does not inherit Codex's bundled Git PATH.
+    # Discover updated installed runtimes instead of relying on one version.
+    windows_apps = Path(os.environ.get("ProgramFiles", r"C:\Program Files")) / "WindowsApps"
+    try:
+        runtimes = sorted(windows_apps.glob("OpenAI.CodexPrimaryRuntime.*"), reverse=True)
+        choices.extend(runtime / "dependencies/native/git/cmd/git.exe" for runtime in runtimes)
+    except OSError:
+        pass
     return next((str(path) for path in choices if path and Path(path).is_file()), None)
 
 

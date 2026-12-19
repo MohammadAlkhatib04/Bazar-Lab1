@@ -147,7 +147,6 @@ def performance(result):
         chart.add(String(x, 214, title, fontName="Helvetica-Bold", fontSize=10))
     chart.add(String(18, 234, "Mean successful HTTP latency - independent vertical axes", fontName="Helvetica", fontSize=9))
     chart.add(String(100, 14, "Blue: cache on     Orange: cache off", fontName="Helvetica", fontSize=9))
-    renderSVG.drawToFile(chart, str(result / "response-time-comparison.svg"))
     story = [p("Observed performance", "title"), p("Bazar Lab 2<br/>" + ACADEMIC_DETAILS, "sub"),
              p("All numbers below are derived from the retained raw HTTP samples. Two fresh independent deployments used the same image and preparation workload. The client ran on the host; all five Linux containers ran on one Docker Desktop host. This is a sequential latency experiment, not a throughput or geographically distributed benchmark."),
              table(data, [181, 85, 85, 65, 91]), Spacer(1, 12), chart,
@@ -171,6 +170,7 @@ def performance(result):
              p("There is one run per mode, with cache-on preceding cache-off. OS scheduling, Docker warmup, CPU scaling and background activity may affect small differences. Workloads are sequential; no confidence intervals or saturation/throughput claims are made. The invalidation samples are no-op writes and exclude replicated SQL work. A stronger evaluation would repeat randomized mode order, use more seeds/workloads, and measure separate physical machines."),
              p("Reproduce", "h"), Preformatted("measure_lab2.cmd\n# Or: python tools/run_docker_experiments.py --leave-running\n# Rebuild PDF/standard vector chart after collecting results:\npython tools/build_lab2_reports.py", STYLES["code"])]
     document(DOCS / "performance_report.pdf", story, "Bazar Lab 2 - Measured Performance")
+    renderSVG.drawToFile(chart, str(result / "response-time-comparison.svg"))
 
 
 if __name__ == "__main__":

@@ -22,7 +22,7 @@ DOCS = ROOT / "docs" / "lab2"
 NAVY, BLUE, GRAY = colors.HexColor("#173352"), colors.HexColor("#306cc5"), colors.HexColor("#f0f3f7")
 ACADEMIC_DETAILS = ("An-Najah National University | Computer Engineering<br/>"
                     "Distributed Operating Systems | Instructor: Dr. Samer Al-Arandi<br/>"
-                    "Mohammad Khatib - Student ID: 12241358 | Mosab Dawood")
+                    "Mohammad Khatib - Student ID: 12241358 | Mosab Dawood - Student ID: 12217479")
 STYLES = {
     "title": ParagraphStyle("title", fontName="Helvetica-Bold", fontSize=21, leading=25, textColor=NAVY, spaceAfter=9),
     "sub": ParagraphStyle("sub", fontName="Helvetica", fontSize=9, leading=12, textColor=colors.HexColor("#526274"), spaceAfter=12),

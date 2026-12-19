@@ -5,7 +5,7 @@ Department: Computer Engineering.
 Course: Distributed Operating Systems.
 Instructor: Dr. Samer Al-Arandi.
 Students: Mohammad Khatib (12241358, GitHub: MohammadAlkhatib04) and
-Mosab Dawood (GitHub: MosabDawood).
+Mosab Dawood (12217479, GitHub: MosabDawood).
 Complete implementation branch: `integration/lab2-validation`.
 
 **Use this exact code link while main remains the historical Lab 1 version:**

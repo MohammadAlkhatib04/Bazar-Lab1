@@ -1,6 +1,11 @@
 # Lab 2 submission guide
 
-Students: MohammadAlkhatib04 and MosabDawood.
+University: An-Najah National University.
+Department: Computer Engineering.
+Course: Distributed Operating Systems.
+Instructor: Dr. Samer Al-Arandi.
+Students: Mohammad Khatib (12241358, GitHub: MohammadAlkhatib04) and
+Mosab Dawood (GitHub: MosabDawood).
 Complete implementation branch: `integration/lab2-validation`.
 
 **Use this exact code link while main remains the historical Lab 1 version:**
@@ -47,9 +52,10 @@ The supplied Lab2-v2.pdf specifies submission to GitHub and documents/output/dat
 inside docs. It does not specify Moodle's accepted input fields or file types.
 If Moodle asks for the solution link, use the exact integration-branch link above.
 If it also requests document uploads, attach design.pdf and performance_report.pdf.
-Follow any additional instructions shown on the actual assignment page. Ensure
-the instructor can access this PRIVATE repository; no public exposure or new
-instructor invitation has been performed automatically.
+Follow any additional instructions shown on the actual assignment page. The
+repository was made PUBLIC for submission. Check the exact integration-branch
+link without signing in before submitting it; no instructor invitation is needed
+while the source remains public.
 
 ## Scope and topology
 

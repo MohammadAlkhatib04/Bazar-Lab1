@@ -164,10 +164,8 @@ git clone bazar-history.bundle bazar-repository
 cd bazar-repository
 ```
 
-The private repository is prepared at
-https://github.com/MohammadAlkhatib04/Bazar-Lab1 and the local `origin` points to it.
-Run `push_github.cmd` on this Windows computer to push the existing commit history.
-Complete the normal GitHub browser sign-in if requested. The script records a
-successful push in `docs/github_push.txt`. Repository creation is confirmed;
-the content upload is not yet confirmed. Do not upload only the ZIP if commit
-history is graded.
+The repository was made public for submission. The completed Lab 2 implementation
+and evidence are on `integration/lab2-validation`:
+https://github.com/MohammadAlkhatib04/Bazar-Lab1/tree/integration/lab2-validation
+The incremental Git history is preserved. Use `docs/lab2/SUBMISSION.md` for the
+current submission checklist; the preceding Lab 1 material is historical.

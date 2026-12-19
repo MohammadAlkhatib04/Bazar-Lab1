@@ -20,6 +20,9 @@ from reportlab.platypus import (PageBreak, Paragraph, Preformatted, SimpleDocTem
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs" / "lab2"
 NAVY, BLUE, GRAY = colors.HexColor("#173352"), colors.HexColor("#306cc5"), colors.HexColor("#f0f3f7")
+ACADEMIC_DETAILS = ("An-Najah National University | Computer Engineering<br/>"
+                    "Distributed Operating Systems | Instructor: Dr. Samer Al-Arandi<br/>"
+                    "Mohammad Khatib - Student ID: 12241358 | Mosab Dawood")
 STYLES = {
     "title": ParagraphStyle("title", fontName="Helvetica-Bold", fontSize=21, leading=25, textColor=NAVY, spaceAfter=9),
     "sub": ParagraphStyle("sub", fontName="Helvetica", fontSize=9, leading=12, textColor=colors.HexColor("#526274"), spaceAfter=12),
@@ -59,7 +62,7 @@ def document(path, story, title):
     path.parent.mkdir(parents=True, exist_ok=True)
     SimpleDocTemplate(str(path), pagesize=A4, rightMargin=44, leftMargin=44,
                       topMargin=43, bottomMargin=51, title=title,
-                      author="MohammadAlkhatib04 and MosabDawood").build(story, onFirstPage=footer, onLaterPages=footer)
+                      author="Mohammad Khatib and Mosab Dawood").build(story, onFirstPage=footer, onLaterPages=footer)
 
 
 def latest_complete():
@@ -72,7 +75,7 @@ def latest_complete():
 
 
 def design(result):
-    story = [p("Bazar Lab 2", "title"), p("Program design and execution guide | Fall 2026<br/>MohammadAlkhatib04 and MosabDawood", "sub"),
+    story = [p("Bazar Lab 2", "title"), p("Program design and execution guide<br/>" + ACADEMIC_DETAILS, "sub"),
              p("1. Architecture and data ownership", "h"),
              p("This extends Lab 1 with seven books, two catalog replicas, two order replicas, and one frontend. Python/Flask exposes JSON REST APIs; Waitress runs one process per service with multiple threads. Every backend has a separate persistent SQLite database. HTTP is the only cross-service data path."),
              table([["Component", "Responsibility"],
@@ -145,7 +148,7 @@ def performance(result):
     chart.add(String(18, 234, "Mean successful HTTP latency - independent vertical axes", fontName="Helvetica", fontSize=9))
     chart.add(String(100, 14, "Blue: cache on     Orange: cache off", fontName="Helvetica", fontSize=9))
     renderSVG.drawToFile(chart, str(result / "response-time-comparison.svg"))
-    story = [p("Observed performance", "title"), p("Bazar Lab 2 | " + escape(result.name), "sub"),
+    story = [p("Observed performance", "title"), p("Bazar Lab 2<br/>" + ACADEMIC_DETAILS, "sub"),
              p("All numbers below are derived from the retained raw HTTP samples. Two fresh independent deployments used the same image and preparation workload. The client ran on the host; all five Linux containers ran on one Docker Desktop host. This is a sequential latency experiment, not a throughput or geographically distributed benchmark."),
              table(data, [181, 85, 85, 65, 91]), Spacer(1, 12), chart,
              p("Interpretation", "h"),

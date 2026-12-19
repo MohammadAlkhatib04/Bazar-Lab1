@@ -1,5 +1,8 @@
 Lab 2 - Replication, Caching and Consistency
-Team: MohammadAlkhatib04 and MosabDawood
+University: An-Najah National University - Computer Engineering
+Course: Distributed Operating Systems
+Instructor: Dr. Samer Al-Arandi
+Students: Mohammad Khatib (12241358) and Mosab Dawood
 
 Complete source code, documentation and measured output:
 https://github.com/MohammadAlkhatib04/Bazar-Lab1/tree/integration/lab2-validation

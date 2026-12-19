@@ -135,9 +135,11 @@ delivery and lost-message/restart injection. The barrier is a contract fixture;
 it does not substitute for the real frontend or TCP tests. After integration run
 `python tools/check_backend.py --http` plus Mohammad's frontend checks. Retained
 child logs for HTTP startup failures are in tmp/cluster-http.
-See backend_test_output.txt for observed checks. No benchmark numbers or real
-five-container success is claimed by unit tests. The shared acceptance checklist,
-actual cache-on/off measurements, and final report still require integrated runs.
+See backend_test_output.txt for the original backend-feature checks. The later
+combined verification passed 47 checks, and the Docker experiment recorded 600
+successful measured requests across both modes. Actual logs, reports and data
+are linked from INTEGRATION.md and SUBMISSION.md; these runtime results are
+separate from the in-process unit-test evidence.
 
 ## Git identity
 
